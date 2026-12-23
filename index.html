@@ -1065,474 +1065,6 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
 .lb-nav.next{right:18px}
 .lb-nav svg{width:24px;height:24px;stroke:#fff;stroke-width:2.5;fill:none}
 
-/* Admin Overlay & CMS Shell */
-.modal-backdrop{
-  position:fixed;
-  inset:0;
-  z-index:900;
-  background:rgba(15,35,42,.72);
-  display:none;
-  align-items:center;
-  justify-content:center;
-  padding:16px;
-  backdrop-filter:blur(3px);
-}
-.modal-backdrop.open{display:flex}
-.auth-card{
-  background:var(--white);
-  width:100%;
-  max-width:440px;
-  border-radius:20px;
-  padding:28px;
-  box-shadow:0 24px 60px rgba(0,0,0,.32);
-}
-.cms-shell{
-  background:var(--cream);
-  width:min(1240px,97vw);
-  height:min(92vh,940px);
-  border-radius:20px;
-  display:flex;
-  flex-direction:column;
-  overflow:hidden;
-  box-shadow:0 24px 70px rgba(0,0,0,.38);
-}
-.cms-topbar{
-  background:var(--teal-dark);
-  color:#fff;
-  padding:12px 20px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  flex-wrap:wrap;
-}
-.cms-topbar-left{display:flex;align-items:center;gap:12px}
-.cms-topbar h3{margin:0;color:#fff;font-size:1.05rem}
-.cms-status{
-  font-size:.76rem;
-  font-weight:700;
-  padding:3px 10px;
-  border-radius:999px;
-  background:rgba(255,255,255,.16);
-  color:#e7f7f4;
-}
-.cms-status.dirty{background:var(--coral);color:#fff}
-.cms-topbar-actions{display:flex;gap:8px;flex-wrap:wrap}
-.cms-top-btn{
-  padding:7px 13px;
-  border-radius:9px;
-  border:1px solid rgba(255,255,255,.32);
-  background:rgba(255,255,255,.12);
-  color:#fff;
-  font-size:.82rem;
-  font-weight:700;
-  cursor:pointer;
-}
-.cms-top-btn:hover{background:rgba(255,255,255,.24)}
-.cms-top-btn.primary{background:#fff;color:var(--teal-dark);border-color:#fff}
-.cms-top-btn.primary:hover{background:var(--mint)}
-
-.cms-layout{
-  flex:1;
-  display:grid;
-  grid-template-columns:235px 1fr;
-  min-height:0;
-  overflow:hidden;
-}
-.cms-side{
-  background:#fff;
-  border-right:1px solid var(--line);
-  padding:14px 10px;
-  display:flex;
-  flex-direction:column;
-  gap:5px;
-  overflow-y:auto;
-}
-.cms-tab{
-  text-align:left;
-  border:none;
-  background:transparent;
-  padding:10px 12px;
-  border-radius:10px;
-  font-weight:700;
-  font-size:.88rem;
-  color:var(--muted);
-  cursor:pointer;
-}
-.cms-tab:hover,.cms-tab.active{background:var(--mint);color:var(--teal-dark)}
-.cms-body{
-  overflow-y:auto;
-  padding:22px;
-  background:var(--cream);
-}
-.cms-card{
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:16px;
-  padding:18px;
-  margin-bottom:16px;
-  box-shadow:0 4px 14px rgba(8,74,82,.05);
-}
-.cms-card-head{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
-  margin-bottom:12px;
-  flex-wrap:wrap;
-}
-.cms-field{margin-bottom:12px}
-.cms-field label{
-  display:block;
-  font-size:.8rem;
-  font-weight:750;
-  color:var(--teal-dark);
-  margin-bottom:4px;
-}
-.cms-field input,.cms-field textarea,.cms-field select{
-  width:100%;
-  padding:9px 11px;
-  border:1px solid #bfd7d5;
-  border-radius:10px;
-  font:inherit;
-  font-size:.9rem;
-  color:var(--ink);
-  background:#fff;
-}
-.cms-field textarea{min-height:74px;resize:vertical}
-.cms-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.cms-row-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
-.cms-btn{
-  display:inline-flex;
-  align-items:center;
-  gap:5px;
-  padding:7px 12px;
-  border-radius:9px;
-  border:1px solid var(--line);
-  background:#fff;
-  color:var(--teal-dark);
-  font-size:.8rem;
-  font-weight:700;
-  cursor:pointer;
-}
-.cms-btn:hover{background:var(--mint)}
-.cms-btn.primary{background:var(--teal);color:#fff;border-color:var(--teal)}
-.cms-btn.primary:hover{background:var(--teal-dark)}
-.cms-btn.danger{color:#b43a24;border-color:#f3c4ba;background:#fff5f2}
-.cms-note{
-  background:#fff5ed;
-  border-left:4px solid var(--coral);
-  border-radius:10px;
-  padding:11px 14px;
-  font-size:.84rem;
-  color:#684b42;
-  margin-bottom:14px;
-}
-.cms-drop{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  border:2px dashed #8ecbc6;
-  border-radius:12px;
-  padding:12px;
-  text-align:center;
-  background:#f1fbf8;
-  cursor:pointer;
-  font-size:.84rem;
-  color:var(--teal-dark);
-  font-weight:700;
-  margin-bottom:8px;
-}
-.cms-drop:hover{background:var(--mint)}
-.cms-photo-prev{
-  width:100%;
-  max-height:170px;
-  object-fit:cover;
-  border-radius:10px;
-  border:1px solid var(--line);
-  margin-bottom:8px;
-  display:block;
-}
-.cms-role-list{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
-.cms-role-item{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
-  padding:10px 14px;
-  border:1px solid var(--line);
-  border-radius:12px;
-  background:#fff;
-  cursor:pointer;
-}
-.cms-role-item.active{border-color:var(--teal);background:var(--mint)}
-.cms-media-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
-  gap:12px;
-  margin-top:12px;
-}
-.cms-media-card{
-  border:1px solid var(--line);
-  border-radius:12px;
-  background:#fbfefe;
-  overflow:hidden;
-  padding:10px;
-  display:flex;
-  flex-direction:column;
-  gap:8px;
-}
-.cms-media-thumb{
-  position:relative;
-  aspect-ratio:16/10;
-  border-radius:8px;
-  overflow:hidden;
-  background:#e5f1ef;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:.78rem;
-  font-weight:700;
-  color:var(--teal-dark);
-}
-.cms-media-thumb img,.cms-media-thumb video{width:100%;height:100%;object-fit:cover}
-.cms-badge{
-  position:absolute;
-  top:6px;
-  left:6px;
-  font-size:.68rem;
-  font-weight:800;
-  padding:2px 7px;
-  border-radius:999px;
-  background:var(--teal-dark);
-  color:#fff;
-}
-.cms-badge.hidden-slot{background:#587078}
-.cms-kpi-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:12px;
-  margin-bottom:16px;
-}
-.cms-kpi{
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:14px;
-  padding:14px 16px;
-}
-.cms-kpi strong{display:block;font-size:1.45rem;color:var(--teal-dark)}
-.cms-kpi span{font-size:.78rem;color:var(--muted);font-weight:600}
-.cms-table-wrap{overflow-x:auto}
-.cms-table{
-  width:100%;
-  border-collapse:collapse;
-  font-size:.82rem;
-}
-.cms-table th{
-  text-align:left;
-  padding:8px 10px;
-  border-bottom:2px solid var(--line);
-  color:var(--teal-dark);
-  font-size:.74rem;
-  text-transform:uppercase;
-  letter-spacing:.06em;
-  white-space:nowrap;
-}
-.cms-table td{
-  padding:9px 10px;
-  border-bottom:1px solid #edf4f3;
-  vertical-align:top;
-}
-.cms-log{
-  background:#17313a;
-  color:#d9f2ee;
-  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-  font-size:.78rem;
-  padding:12px;
-  border-radius:10px;
-  max-height:180px;
-  overflow-y:auto;
-  white-space:pre-wrap;
-  margin-top:10px;
-}
-
-/* Switch Toggle (Visitor Email Notifications) */
-.toggle-row{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:14px;
-  flex-wrap:wrap;
-  margin-bottom:12px;
-}
-.switch-wrap{
-  display:inline-flex;
-  align-items:center;
-  gap:10px;
-  cursor:pointer;
-  user-select:none;
-}
-.switch-input{position:absolute;opacity:0;width:0;height:0}
-.switch-track{
-  position:relative;
-  width:48px;
-  height:26px;
-  border-radius:999px;
-  background:#b9cbc9;
-  transition:background .18s ease;
-  display:inline-block;
-}
-.switch-track::after{
-  content:"";
-  position:absolute;
-  top:3px;
-  left:3px;
-  width:20px;
-  height:20px;
-  border-radius:50%;
-  background:#fff;
-  box-shadow:0 2px 5px rgba(0,0,0,.22);
-  transition:transform .18s ease;
-}
-.switch-input:checked + .switch-track{background:var(--teal)}
-.switch-input:checked + .switch-track::after{transform:translateX(22px)}
-.status-badge{
-  display:inline-block;
-  font-size:.74rem;
-  font-weight:850;
-  padding:3px 10px;
-  border-radius:999px;
-  letter-spacing:.05em;
-  text-transform:uppercase;
-}
-.status-badge.on{background:#d4f4ec;color:#075b66;border:1px solid #8ecbc6}
-.status-badge.off{background:#f1f5f5;color:#587078;border:1px solid #d2dede}
-
-/* Built-In Photo Editor Modal */
-.pe-shell{
-  background:var(--white);
-  width:min(1080px,96vw);
-  max-height:92vh;
-  border-radius:18px;
-  display:flex;
-  flex-direction:column;
-  overflow:hidden;
-  box-shadow:0 24px 70px rgba(0,0,0,.42);
-}
-.pe-head{
-  background:var(--teal-dark);
-  color:#fff;
-  padding:12px 18px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
-}
-.pe-head h3{margin:0;color:#fff;font-size:1.05rem}
-.pe-body{
-  flex:1;
-  display:grid;
-  grid-template-columns:1fr 300px;
-  min-height:0;
-  overflow:hidden;
-}
-.pe-canvas-area{
-  background:#11262c;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  padding:18px;
-  gap:10px;
-  overflow:auto;
-  min-height:280px;
-}
-#pe-canvas{
-  max-width:100%;
-  max-height:62vh;
-  border-radius:8px;
-  box-shadow:0 12px 32px rgba(0,0,0,.45);
-  cursor:grab;
-  touch-action:none;
-  background:#fff;
-}
-#pe-canvas:active{cursor:grabbing}
-.pe-hint{
-  font-size:.78rem;
-  color:#c2d7da;
-  text-align:center;
-}
-.pe-controls{
-  padding:14px;
-  overflow-y:auto;
-  background:var(--cream);
-  display:flex;
-  flex-direction:column;
-  gap:12px;
-}
-.pe-group{
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:12px;
-  padding:12px;
-}
-.pe-group label{
-  display:flex;
-  justify-content:space-between;
-  font-size:.78rem;
-  font-weight:750;
-  color:var(--teal-dark);
-  margin-bottom:4px;
-}
-.pe-group input[type="range"]{width:100%;accent-color:var(--teal)}
-.pe-chip-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
-.pe-chip{
-  padding:5px 9px;
-  border-radius:8px;
-  border:1px solid var(--line);
-  background:#fff;
-  color:var(--ink);
-  font-size:.75rem;
-  font-weight:700;
-  cursor:pointer;
-}
-.pe-chip:hover,.pe-chip.active{background:var(--mint);border-color:var(--teal);color:var(--teal-dark)}
-.pe-foot{
-  border-top:1px solid var(--line);
-  background:#fff;
-  padding:12px 18px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
-  flex-wrap:wrap;
-}
-
-/* Toast */
-.toast-wrap{
-  position:fixed;
-  bottom:22px;
-  left:50%;
-  transform:translateX(-50%);
-  z-index:1200;
-  display:flex;
-  flex-direction:column;
-  gap:6px;
-  pointer-events:none;
-}
-.toast{
-  background:var(--ink);
-  color:#fff;
-  padding:10px 18px;
-  border-radius:10px;
-  font-size:.86rem;
-  font-weight:700;
-  box-shadow:0 8px 24px rgba(0,0,0,.25);
-}
-.toast.ok{background:#0b7a5c}
-.toast.err{background:#c0402a}
-
 @media(max-width:800px){
   .nav{align-items:flex-start;padding-top:14px;padding-bottom:14px;flex-direction:column}
   .hero{grid-template-columns:1fr}
@@ -1570,14 +1102,14 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
 
 <header class="topbar">
   <div class="wrap nav">
-    <a class="brand" href="#home" data-page="home">
+    <a class="brand active" href="#home" data-page="home">
       <span id="site-brand-name" style="display:inline;font-size:1rem;color:inherit;letter-spacing:.02em;text-transform:none;font-weight:850">WAI PHYO AUNG, REA</span>
       <span id="site-brand-sub">Civil &amp; Construction Engineer</span>
     </a>
     <nav class="links" aria-label="Main navigation">
-      <a href="#home" data-page="home" class="">Home</a>
+      <a href="#home" data-page="home" class="active">Home</a>
       <a href="#about" data-page="about">About Me</a>
-      <a href="#experience" data-page="experience" class="active">Professional Experience</a>
+      <a href="#experience" data-page="experience">Professional Experience</a>
       <a href="#qualifications" data-page="qualifications">Qualifications</a>
       <a href="#contact" data-page="contact">Contact</a>
     </nav>
@@ -1585,9 +1117,9 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
 </header>
 
 <main class="wrap">
-  <section class="page" id="home" aria-label="Home" data-mount="home"></section>
+  <section class="page active" id="home" aria-label="Home" data-mount="home"></section>
   <section class="page" id="about" aria-label="About Me" data-mount="about"></section>
-  <section class="page active" id="experience" aria-label="Professional Experience" data-mount="experience"></section>
+  <section class="page" id="experience" aria-label="Professional Experience" data-mount="experience"></section>
   <section class="page" id="qualifications" aria-label="Qualifications" data-mount="qualifications"></section>
   <section class="page" id="contact" aria-label="Contact" data-mount="contact"></section>
 </main>
@@ -1595,10 +1127,7 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
 <footer class="footer">
   <div class="wrap footer-inner">
     <span id="footer-left">© 2026 Wai Phyo Aung · Civil &amp; Construction Engineer</span>
-    <button type="button" class="admin-foot-link" id="admin-trigger-btn" aria-label="Open Admin CMS">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-      Admin
-    </button>
+    
   </div>
 </footer>
 
@@ -1631,127 +1160,18 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
   </button>
 </div>
 
-<!-- Admin Login / Gate Modal -->
-<div class="modal-backdrop" id="auth-modal">
-  <div class="auth-card" id="auth-card">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
-      <h3 style="margin:0;color:var(--teal-dark)">Admin CMS</h3>
-      <button type="button" id="auth-close" aria-label="Close" style="border:none;background:none;font-size:1.5rem;cursor:pointer;color:var(--muted)">×</button>
-    </div>
-    <div class="cms-note">Edits save immediately in this browser. Use <strong>Export HTML</strong> or <strong>Publish to GitHub</strong> to make them live for visitors.</div>
-    <div id="auth-body"></div>
-  </div>
-</div>
 
-<!-- Full-Screen Tabbed Admin CMS Overlay -->
-<div class="modal-backdrop" id="cms-modal">
-  <div class="cms-shell" id="cms-shell">
-    <div class="cms-topbar">
-      <div class="cms-topbar-left">
-        <h3>Portfolio Admin CMS</h3>
-        <span class="cms-status" id="cms-status">Saved in browser</span>
-      </div>
-      <div class="cms-topbar-actions">
-        <button type="button" class="cms-top-btn" id="cms-save-btn">Save Changes</button>
-        <button type="button" class="cms-top-btn" id="cms-preview-btn">Preview Site</button>
-        <button type="button" class="cms-top-btn primary" id="cms-export-btn">Export HTML</button>
-        <button type="button" class="cms-top-btn" id="cms-close-btn" aria-label="Close CMS">× Close</button>
-      </div>
-    </div>
-    <div class="cms-layout">
-      <aside class="cms-side" id="cms-side">
-        <button type="button" class="cms-tab" data-cms="home">Home</button>
-        <button type="button" class="cms-tab" data-cms="about">About Me</button>
-        <button type="button" class="cms-tab" data-cms="experience">Professional Experience</button>
-        <button type="button" class="cms-tab" data-cms="qualifications">Qualifications &amp; Certs</button>
-        <button type="button" class="cms-tab" data-cms="contact">Contact &amp; Footer</button>
-        <button type="button" class="cms-tab" data-cms="typography">Text &amp; Alignment</button>
-        <button type="button" class="cms-tab" data-cms="visitors">Visitors &amp; Notifications</button>
-        <button type="button" class="cms-tab active" data-cms="publish">Save, Backup &amp; GitHub</button>
-      </aside>
-      <div class="cms-body" id="cms-body"></div>
-    </div>
-  </div>
-</div>
 
-<!-- Built-In HTML5 Canvas Photo Editor Modal -->
-<div class="modal-backdrop" id="pe-modal" style="z-index:1100">
-  <div class="pe-shell">
-    <div class="pe-head">
-      <h3>Edit Photo</h3>
-      <button type="button" id="pe-close" style="border:none;background:none;color:#fff;font-size:1.5rem;cursor:pointer;line-height:1">×</button>
-    </div>
-    <div class="pe-body">
-      <div class="pe-canvas-area">
-        <canvas id="pe-canvas" width="800" height="500"></canvas>
-        <div class="pe-hint">Drag on image to pan · Use Zoom &amp; Crop controls on the right</div>
-      </div>
-      <div class="pe-controls">
-        <div class="pe-group">
-          <label>Aspect Ratio / Crop</label>
-          <div class="pe-chip-row" id="pe-ratios">
-            <button type="button" class="pe-chip active" data-ratio="free">Original</button>
-            <button type="button" class="pe-chip" data-ratio="1">1:1 Square</button>
-            <button type="button" class="pe-chip" data-ratio="1.333">4:3</button>
-            <button type="button" class="pe-chip" data-ratio="1.6">16:10 Gallery</button>
-            <button type="button" class="pe-chip" data-ratio="1.778">16:9 Wide</button>
-            <button type="button" class="pe-chip" data-ratio="0.8">4:5 Portrait</button>
-            <button type="button" class="pe-chip" data-ratio="1.414">A4 Landscape</button>
-          </div>
-        </div>
-        <div class="pe-group">
-          <label>Zoom <span id="pe-zoom-val">1.0x</span></label>
-          <input type="range" id="pe-zoom" min="1" max="3" step="0.02" value="1">
-          <div class="pe-chip-row" style="margin-top:8px">
-            <button type="button" class="pe-chip" id="pe-rot-l">↺ Rotate 90° L</button>
-            <button type="button" class="pe-chip" id="pe-rot-r">↻ Rotate 90° R</button>
-            <button type="button" class="pe-chip" id="pe-flip-h">↔ Flip H</button>
-            <button type="button" class="pe-chip" id="pe-flip-v">↕ Flip V</button>
-          </div>
-        </div>
-        <div class="pe-group">
-          <label>Filter Presets</label>
-          <div class="pe-chip-row" id="pe-presets">
-            <button type="button" class="pe-chip active" data-preset="original">Original</button>
-            <button type="button" class="pe-chip" data-preset="auto">Auto Enhance</button>
-            <button type="button" class="pe-chip" data-preset="doc">Crisp Document</button>
-            <button type="button" class="pe-chip" data-preset="bw">B&amp;W</button>
-          </div>
-        </div>
-        <div class="pe-group">
-          <label>Brightness <span id="pe-bri-val">100%</span></label>
-          <input type="range" id="pe-bri" min="50" max="150" value="100">
-          <label style="margin-top:8px">Contrast <span id="pe-con-val">100%</span></label>
-          <input type="range" id="pe-con" min="50" max="150" value="100">
-          <label style="margin-top:8px">Saturation <span id="pe-sat-val">100%</span></label>
-          <input type="range" id="pe-sat" min="0" max="180" value="100">
-        </div>
-        <div class="pe-group">
-          <label for="pe-quality">Output Quality</label>
-          <select id="pe-quality" style="width:100%;padding:7px 9px;border:1px solid #bfd7d5;border-radius:8px;font:inherit;font-size:.82rem">
-            <option value="web">Web Optimized (80% / max 1200px)</option>
-            <option value="hd">Crisp HD (90% / max 1800px)</option>
-          </select>
-          <div id="pe-size-est" style="font-size:.76rem;color:var(--muted);margin-top:5px;font-weight:600">Estimated size: —</div>
-        </div>
-      </div>
-    </div>
-    <div class="pe-foot">
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <button type="button" class="cms-btn" id="pe-reset">Reset</button>
-        <button type="button" class="cms-btn" id="pe-download">Download Copy</button>
-      </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <button type="button" class="cms-btn" id="pe-cancel">Cancel</button>
-        <button type="button" class="cms-btn primary" id="pe-apply">Apply Edit</button>
-      </div>
-    </div>
-  </div>
-</div>
 
-<div class="toast-wrap" id="toast-wrap"></div>
 
-<!-- Single Source of Truth JSON Seed (PUBLIC DATA ONLY — NO PRIVATE ANALYTICS OR TOKENS) -->
+
+
+
+
+
+
+
+
 <script id="portfolio-seed" type="application/json">
 {
   "settings": {
@@ -1827,21 +1247,6 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
       "contactCard": "",
       "contactDetails": ""
     }
-  },
-  "notifications": {
-    "enabled": false,
-    "recipientEmail": "wphyoaung83@gmail.com",
-    "provider": "formsubmit",
-    "formsubmitTarget": "wphyoaung83@gmail.com",
-    "web3formsKey": "",
-    "endpoint": "",
-    "emailjsServiceId": "",
-    "emailjsTemplateId": "",
-    "emailjsPublicKey": "",
-    "oncePerSession": true,
-    "cooldown": "session",
-    "ignoreAdminPreview": true,
-    "notifyOnInquiry": true
   },
   "home": {
     "eyebrow": "Auckland, New Zealand · International experience",
@@ -2531,19 +1936,9 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
 (() => {
   "use strict";
 
-  const DRAFT_KEY = "wpa_portfolio_draft_v3";
-  const PASS_KEY = "wpa_portfolio_passhash_v3";
-  const GH_KEY = "wpa_portfolio_github_v3";
-  const VISITOR_KEY = "wpa_portfolio_visitors_v3";
-  const INQUIRY_KEY = "wpa_portfolio_inquiries_v3";
-  const NOTIFY_LOG_KEY = "wpa_portfolio_notify_log_v3";
   const NOTIFY_LAST_KEY = "wpa_portfolio_notify_last_v3";
   const NOTIFY_SESS_KEY = "wpa_portfolio_notify_sess_v3";
-  const SESSION_FLAG = "wpa_portfolio_session_v3";
-  const ADMIN_EXT_KEY = "wpa_portfolio_admin_ext_v3";
-  const IDB_NAME = "wpa_portfolio_media_v3";
-  const IDB_STORE = "blobs";
-
+  const VALID_ALIGNS = ["left", "center", "right", "justify"];
   const DEFAULT_TYPOGRAPHY = {
     fontSize: 16,
     lineHeight: 1.65,
@@ -2552,54 +1947,27 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     bodyAlign: "left",
     headingAlign: "left",
     listAlign: "left",
-    sections: {
-      homeHero: "",
-      homeLead: "",
-      homeBody: "",
-      homeContribs: "",
-      aboutIntro: "",
-      aboutBio: "",
-      aboutApproach: "",
-      aboutCommunity: "",
-      expIntro: "",
-      expSummary: "",
-      expBullets: "",
-      qualIntro: "",
-      qualLists: "",
-      qualNzbc: "",
-      qualCta: "",
-      contactIntro: "",
-      contactCard: "",
-      contactDetails: ""
-    }
+    sections: {}
   };
 
-  let siteData = loadInitialData();
-  let isDirty = false;
-  let currentCMSTab = "home";
-  let activeRoleIdx = 1;
+  function loadSeedJSON() {
+    try { return JSON.parse(document.getElementById("portfolio-seed").textContent); }
+    catch { return {}; }
+  }
+
+  const siteData = loadSeedJSON();
   let activeCertFilter = "All";
   const expandedRoles = {};
   const carouselOffsets = {};
-  const blobUrlCache = {};
-  let authUnlocked = false;
 
   // Lightbox state
-  let lbMode = "media"; // "media" | "cert"
+  let lbMode = "media";
   let lbRoleIdx = -1;
   let lbMediaIdx = -1;
   let lbCertList = [];
   let lbCertIdx = -1;
   let lbZoom = 1;
 
-  // Photo Editor state
-  let peCallback = null;
-  let peImg = null;
-  let peState = { ratio: "free", zoom: 1, panX: 0, panY: 0, rot: 0, flipH: false, flipV: false, bri: 100, con: 100, sat: 100 };
-  let peDragging = false;
-  let peDragStart = { x: 0, y: 0, px: 0, py: 0 };
-
-  /* ---------------- SAFE HELPERS ---------------- */
   function esc(str) {
     return String(str == null ? "" : str)
       .replace(/&/g, "&amp;")
@@ -2612,19 +1980,9 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
   function safeUrl(url) {
     const s = String(url || "").trim();
     if (!s) return "";
-    if (/^(https?:|mailto:|tel:|data:image\/|data:video\/|blob:|idb:\/\/|media\/|\.\/media\/)/i.test(s)) return s;
+    if (/^(https?:|mailto:|tel:|data:image\/|data:video\/|media\/|\.\/media\/)/i.test(s)) return s;
     if (/^[a-zA-Z0-9_\-./]+$/.test(s) && !s.startsWith("//")) return s;
     return "";
-  }
-
-  function slugFileName(name, fallbackExt = "mp4") {
-    const clean = String(name || "media")
-      .toLowerCase()
-      .replace(/[^a-z0-9._-]+/g, "-")
-      .replace(/-+/g, "-")
-      .replace(/^-|-$/g, "");
-    if (!clean) return `file-${Date.now()}.${fallbackExt}`;
-    return clean.includes(".") ? clean : `${clean}.${fallbackExt}`;
   }
 
   function getEmbedUrl(url) {
@@ -2641,345 +1999,10 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     return m ? `https://img.youtube.com/vi/${m[1]}/hqdefault.jpg` : "";
   }
 
-  function toast(msg, kind = "") {
-    const wrap = document.getElementById("toast-wrap");
-    const el = document.createElement("div");
-    el.className = "toast " + kind;
-    el.textContent = msg;
-    wrap.appendChild(el);
-    setTimeout(() => el.remove(), 2700);
-  }
-
-  function setDirty(flag) {
-    isDirty = flag;
-    const st = document.getElementById("cms-status");
-    if (!st) return;
-    st.textContent = flag ? "Unsaved edits" : "Saved in browser";
-    st.classList.toggle("dirty", flag);
-  }
-
-  function loadSeedJSON() {
-    try {
-      return JSON.parse(document.getElementById("portfolio-seed").textContent);
-    } catch {
-      return {};
-    }
-  }
-
-  function mergeWithDefaults(parsed, seed) {
-    const out = JSON.parse(JSON.stringify(seed));
-    if (!parsed || typeof parsed !== "object") return out;
-    if (parsed.settings) {
-      out.settings = Object.assign(out.settings, parsed.settings);
-      if (!Array.isArray(out.settings.snapshotHeaders) || out.settings.snapshotHeaders.length !== 4) {
-        out.settings.snapshotHeaders = Array.isArray(seed.settings.snapshotHeaders) ? seed.settings.snapshotHeaders.slice() : ["Position", "Company & Country", "Project/Scope", "Period"];
-      }
-      if (!Array.isArray(out.settings.snapshotCols) || out.settings.snapshotCols.length !== 4) {
-        out.settings.snapshotCols = [true, true, true, true];
-      }
-      if (!Array.isArray(out.settings.snapshotColAlign) || out.settings.snapshotColAlign.length !== 4) {
-        out.settings.snapshotColAlign = ["left", "left", "left", "left"];
-      }
-    }
-    if (Array.isArray(parsed.snapshotRows)) out.snapshotRows = parsed.snapshotRows;
-    const baseTypo = seed.typography || DEFAULT_TYPOGRAPHY;
-    if (parsed.typography && typeof parsed.typography === "object") {
-      const mergedSections = Object.assign({}, DEFAULT_TYPOGRAPHY.sections, baseTypo.sections || {}, parsed.typography.sections || {});
-      out.typography = Object.assign({}, DEFAULT_TYPOGRAPHY, baseTypo, parsed.typography, { sections: mergedSections });
-    } else {
-      out.typography = JSON.parse(JSON.stringify(baseTypo));
-    }
-    if (parsed.notifications) out.notifications = Object.assign(out.notifications, parsed.notifications);
-    if (parsed.home) out.home = Object.assign(out.home, parsed.home);
-    if (parsed.about) {
-      out.about = Object.assign(out.about, parsed.about);
-      if (!Array.isArray(out.about.paragraphAligns)) out.about.paragraphAligns = [];
-    }
-    if (parsed.experienceIntro) out.experienceIntro = Object.assign(out.experienceIntro, parsed.experienceIntro);
-    // Migration: remove old timeline subtitle from any saved browser drafts
-    if (out.experienceIntro && String(out.experienceIntro.lead || "").trim() === "Eight roles presented in one continuous reverse-chronological timeline, with no country grouping.") {
-      out.experienceIntro.lead = "";
-    }
-    if (Array.isArray(parsed.roles)) out.roles = parsed.roles;
-    if (parsed.qualifications) out.qualifications = Object.assign(out.qualifications, parsed.qualifications);
-    if (Array.isArray(parsed.certificates)) out.certificates = parsed.certificates;
-    if (parsed.contact) out.contact = Object.assign(out.contact, parsed.contact);
-    return out;
-  }
-
-  function loadInitialData() {
-    const seed = loadSeedJSON();
-    try {
-      const raw = localStorage.getItem(DRAFT_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw);
-        if (parsed && parsed.home && Array.isArray(parsed.roles)) {
-          return mergeWithDefaults(parsed, seed);
-        }
-      }
-    } catch {}
-    return seed;
-  }
-
-  function saveDraft(notify = true) {
-    try {
-      localStorage.setItem(DRAFT_KEY, JSON.stringify(siteData));
-      setDirty(false);
-      renderAll();
-      if (notify) toast("Saved in browser", "ok");
-    } catch {
-      toast("Browser storage full — use Export HTML or smaller photos", "err");
-    }
-  }
-
   function scrollTopSmooth() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  /* ---------------- SILENT ANONYMOUS VISITOR TRACKING ---------------- */
-  function loadVisitorLog() {
-    try {
-      const d = JSON.parse(localStorage.getItem(VISITOR_KEY) || "null");
-      if (d && Array.isArray(d.sessions)) return d;
-    } catch {}
-    return { totalVisits: 0, sessions: [] };
-  }
-
-  function recordVisit(pageName) {
-    try {
-      const log = loadVisitorLog();
-      const isNewSession = !sessionStorage.getItem(SESSION_FLAG);
-      const now = new Date().toISOString();
-      const device = window.innerWidth <= 800 ? "Mobile" : "Desktop";
-      let ref = "Direct";
-      try {
-        if (document.referrer) ref = new URL(document.referrer).hostname || "Direct";
-      } catch {}
-
-      if (isNewSession) {
-        sessionStorage.setItem(SESSION_FLAG, String(Date.now()));
-        log.totalVisits = (log.totalVisits || 0) + 1;
-        log.sessions.unshift({
-          id: sessionStorage.getItem(SESSION_FLAG),
-          ts: now,
-          device,
-          ref,
-          pages: [pageName || "home"]
-        });
-        if (log.sessions.length > 60) log.sessions = log.sessions.slice(0, 60);
-      } else if (log.sessions.length) {
-        const cur = log.sessions[0];
-        if (!cur.pages.includes(pageName)) cur.pages.push(pageName);
-        cur.ts = now;
-      }
-      localStorage.setItem(VISITOR_KEY, JSON.stringify(log));
-    } catch {}
-  }
-
-  function loadInquiries() {
-    try {
-      const arr = JSON.parse(localStorage.getItem(INQUIRY_KEY) || "[]");
-      return Array.isArray(arr) ? arr : [];
-    } catch {
-      return [];
-    }
-  }
-
-  function saveInquiries(arr) {
-    try { localStorage.setItem(INQUIRY_KEY, JSON.stringify(arr)); } catch {}
-  }
-
-  /* ---------------- SWITCHABLE VISITOR EMAIL NOTIFICATIONS ---------------- */
-  function loadNotifyLog() {
-    try {
-      const arr = JSON.parse(localStorage.getItem(NOTIFY_LOG_KEY) || "[]");
-      return Array.isArray(arr) ? arr : [];
-    } catch { return []; }
-  }
-
-  function addNotifyLog(trigger, page, statusText) {
-    try {
-      const arr = loadNotifyLog();
-      arr.unshift({ ts: new Date().toISOString(), trigger, page, status: statusText });
-      localStorage.setItem(NOTIFY_LOG_KEY, JSON.stringify(arr.slice(0, 40)));
-    } catch {}
-  }
-
-  function getCooldownMs(mode) {
-    if (mode === "30m") return 30 * 60 * 1000;
-    if (mode === "1h") return 60 * 60 * 1000;
-    if (mode === "24h") return 24 * 60 * 60 * 1000;
-    return 0;
-  }
-
-  function shouldSendVisitNotification() {
-    const n = siteData.notifications || {};
-    if (!n.enabled) return false;
-    if (n.ignoreAdminPreview !== false) {
-      if (location.protocol === "file:") return false;
-      if (location.hash === "#admin") return false;
-      const cms = document.getElementById("cms-modal");
-      if (cms && cms.classList.contains("open")) return false;
-    }
-    if (n.oncePerSession !== false && sessionStorage.getItem(NOTIFY_SESS_KEY)) return false;
-    const cdMs = getCooldownMs(n.cooldown);
-    if (cdMs > 0) {
-      const last = Number(localStorage.getItem(NOTIFY_LAST_KEY) || 0);
-      if (Date.now() - last < cdMs) return false;
-    }
-    return true;
-  }
-
-  async function dispatchEmailNotification(trigger, payload) {
-    const n = siteData.notifications || {};
-    const provider = n.provider || "formsubmit";
-    const subject = payload.subject || `[Portfolio Alert] ${trigger}`;
-    const bodyObj = Object.assign({ _subject: subject, trigger, timestamp: new Date().toISOString(), siteUrl: location.href }, payload);
-
-    try {
-      let res;
-      if (provider === "formsubmit") {
-        const target = (n.formsubmitTarget || n.recipientEmail || "wphyoaung83@gmail.com").trim();
-        res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(target)}`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(Object.assign({ _template: "table", _captcha: "false" }, bodyObj))
-        });
-      } else if (provider === "web3forms") {
-        const key = (n.web3formsKey || "").trim();
-        if (!key) return { ok: false, status: "Missing Web3Forms Access Key" };
-        res = await fetch("https://api.web3forms.com/submit", {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(Object.assign({ access_key: key, subject }, bodyObj))
-        });
-      } else if (provider === "formspree") {
-        const ep = (n.endpoint || "").trim();
-        if (!ep) return { ok: false, status: "Missing Formspree / Webhook URL" };
-        res = await fetch(ep, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(bodyObj)
-        });
-      } else if (provider === "emailjs") {
-        const sid = (n.emailjsServiceId || "").trim();
-        const tid = (n.emailjsTemplateId || "").trim();
-        const pkey = (n.emailjsPublicKey || "").trim();
-        if (!sid || !tid || !pkey) return { ok: false, status: "Missing EmailJS credentials" };
-        res = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            service_id: sid,
-            template_id: tid,
-            user_id: pkey,
-            template_params: Object.assign({ to_email: n.recipientEmail || "wphyoaung83@gmail.com" }, bodyObj)
-          })
-        });
-      } else {
-        return { ok: false, status: "Unknown provider" };
-      }
-      const ok = res && res.ok;
-      const msg = ok ? `HTTP ${res.status} Sent` : `HTTP ${res ? res.status : "ERR"} Failed`;
-      addNotifyLog(trigger, payload.page || "home", msg);
-      return { ok, status: msg };
-    } catch (err) {
-      const msg = `Network error: ${err.message}`;
-      addNotifyLog(trigger, payload.page || "home", msg);
-      return { ok: false, status: msg };
-    }
-  }
-
-  function maybeNotifyVisit(pageName) {
-    if (!shouldSendVisitNotification()) return;
-    sessionStorage.setItem(NOTIFY_SESS_KEY, "1");
-    localStorage.setItem(NOTIFY_LAST_KEY, String(Date.now()));
-    const device = window.innerWidth <= 800 ? "Mobile" : "Desktop";
-    let ref = "Direct";
-    try { if (document.referrer) ref = new URL(document.referrer).hostname || "Direct"; } catch {}
-    dispatchEmailNotification("Visit", {
-      subject: `[Portfolio Visit] Page: ${pageName}`,
-      page: pageName,
-      referrer: ref,
-      device,
-      viewport: `${window.innerWidth}x${window.innerHeight}`
-    }).catch(() => {});
-  }
-
-  /* ---------------- INDEXEDDB FOR LOCAL MP4 ---------------- */
-  function openIDB() {
-    return new Promise((resolve, reject) => {
-      try {
-        const req = indexedDB.open(IDB_NAME, 1);
-        req.onupgradeneeded = e => {
-          const db = e.target.result;
-          if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE);
-        };
-        req.onsuccess = e => resolve(e.target.result);
-        req.onerror = () => reject(req.error);
-      } catch (err) {
-        reject(err);
-      }
-    });
-  }
-
-  async function idbPut(key, blob) {
-    try {
-      const db = await openIDB();
-      return new Promise(resolve => {
-        const tx = db.transaction(IDB_STORE, "readwrite");
-        tx.objectStore(IDB_STORE).put(blob, key);
-        tx.oncomplete = () => resolve(true);
-        tx.onerror = () => resolve(false);
-      });
-    } catch { return false; }
-  }
-
-  async function idbGet(key) {
-    try {
-      const db = await openIDB();
-      return new Promise(resolve => {
-        const tx = db.transaction(IDB_STORE, "readonly");
-        const req = tx.objectStore(IDB_STORE).get(key);
-        req.onsuccess = () => resolve(req.result || null);
-        req.onerror = () => resolve(null);
-      });
-    } catch { return null; }
-  }
-
-  async function resolveIdbUrl(src) {
-    if (!src || !src.startsWith("idb://")) return src || "";
-    const key = src.slice(6);
-    if (blobUrlCache[key]) return blobUrlCache[key];
-    const blob = await idbGet(key);
-    if (!blob) return "";
-    blobUrlCache[key] = URL.createObjectURL(blob);
-    return blobUrlCache[key];
-  }
-
-  /* ---------------- IMAGE COMPRESSION ---------------- */
-  function compressImage(file, maxW = 1200, quality = 0.82) {
-    return new Promise((resolve, reject) => {
-      const reader = new FileReader();
-      reader.onload = ev => {
-        const img = new Image();
-        img.onload = () => {
-          const scale = img.width > maxW ? maxW / img.width : 1;
-          const canvas = document.createElement("canvas");
-          canvas.width = Math.round(img.width * scale);
-          canvas.height = Math.round(img.height * scale);
-          canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
-          resolve(canvas.toDataURL("image/jpeg", quality));
-        };
-        img.onerror = reject;
-        img.src = ev.target.result;
-      };
-      reader.onerror = reject;
-      reader.readAsDataURL(file);
-    });
-  }
-
-  /* ---------------- SVG ICONS ---------------- */
   const ICON_PHOTO = `<svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>`;
   const ICON_VIDEO = `<svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15" height="14" rx="2"></rect><polygon points="17 9 22 6 22 18 17 15 17 9"></polygon></svg>`;
   const ICON_CERT = `<svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path></svg>`;
@@ -2987,15 +2010,7 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
   const ICON_CHEV_DOWN = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>`;
   const ICON_ZOOM = `<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>`;
   const ICON_DOWNLOAD = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>`;
-  const ALIGN_ICONS = {
-    left: `<svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="15" y2="12"></line><line x1="3" y1="18" x2="18" y2="18"></line></svg>`,
-    center: `<svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="6" y1="12" x2="18" y2="12"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>`,
-    right: `<svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="9" y1="12" x2="21" y2="12"></line><line x1="6" y1="18" x2="21" y2="18"></line></svg>`,
-    justify: `<svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>`
-  };
-  const VALID_ALIGNS = ["left", "center", "right", "justify"];
 
-  /* ---------------- TYPOGRAPHY & ALIGNMENT HELPERS ---------------- */
   function ensureTypography() {
     if (!siteData.typography || typeof siteData.typography !== "object") {
       siteData.typography = JSON.parse(JSON.stringify(DEFAULT_TYPOGRAPHY));
@@ -3018,9 +2033,7 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
   }
 
   function resolveAlign(overrideVal, sectionKey, fallbackType = "body") {
-    const ov = normAlign(overrideVal);
-    if (ov) return ov;
-    return getSectionAlign(sectionKey, fallbackType);
+    return normAlign(overrideVal) || getSectionAlign(sectionKey, fallbackType);
   }
 
   function alignClass(val) {
@@ -3035,93 +2048,15 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     return "";
   }
 
-  function applyTypographyCSS(rootEl, dataObj, toggleBodyClass = true) {
+  function applyTypographyCSS(rootEl, dataObj) {
     const t = (dataObj && dataObj.typography) || {};
-    const fs = Math.min(20, Math.max(14, Number(t.fontSize) || 16));
-    const lh = Math.min(2.2, Math.max(1.2, Number(t.lineHeight) || 1.65));
-    const pg = Math.min(2.0, Math.max(0.4, Number(t.paraGap) || 1.0));
-    const ba = normAlign(t.bodyAlign) || "left";
-    const ha = normAlign(t.headingAlign) || "left";
-    const la = normAlign(t.listAlign) || "left";
-    rootEl.style.setProperty("--base-font-size", fs + "px");
-    rootEl.style.setProperty("--body-line-height", String(lh));
-    rootEl.style.setProperty("--para-gap", pg + "em");
-    rootEl.style.setProperty("--align-body", ba);
-    rootEl.style.setProperty("--align-heading", ha);
-    rootEl.style.setProperty("--align-list", la);
-    if (toggleBodyClass && document.body) {
-      document.body.classList.toggle("hyphens-on", t.autoHyphens !== false);
-    }
-  }
-
-  function buildAlignBarHTML(key, currentVal, opts = {}) {
-    const allowAuto = !!opts.allowAuto;
-    const labeled = !!opts.labeled;
-    const cur = allowAuto ? normAlign(currentVal) : (normAlign(currentVal) || "left");
-    const titles = { left: "Left align", center: "Center", right: "Right align", justify: "Justify" };
-    const shortLbls = { left: "Left", center: "Center", right: "Right", justify: "Justify" };
-    const autoBtn = allowAuto
-      ? `<button type="button" class="align-btn ${cur === "" ? "active" : ""}" data-align-key="${esc(key)}" data-align-val="" title="Inherit default alignment">Auto</button>`
-      : "";
-    const btns = VALID_ALIGNS.map(v => `
-      <button type="button" class="align-btn ${cur === v ? "active" : ""}" data-align-key="${esc(key)}" data-align-val="${v}" title="${titles[v]}" aria-label="${titles[v]}">${ALIGN_ICONS[v]}${labeled ? `<span>${shortLbls[v]}</span>` : ""}</button>
-    `).join("");
-    return `<div class="align-bar ${labeled ? "labeled" : ""}" role="group" aria-label="Text alignment">${autoBtn}${btns}</div>`;
-  }
-
-  function bindAlignBars(scopeEl, onChange) {
-    if (!scopeEl) return;
-    scopeEl.querySelectorAll("[data-align-key]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const key = btn.dataset.alignKey;
-        const val = btn.dataset.alignVal;
-        const group = btn.closest(".align-bar");
-        if (group) group.querySelectorAll(".align-btn").forEach(b => b.classList.toggle("active", b === btn));
-        onChange(key, val);
-      });
-    });
-  }
-
-  /* ---------------- SEO / OPEN GRAPH & CV HELPERS ---------------- */
-  function syncMetaTags(doc, dataObj, stripEmpty = false) {
-    const head = doc.querySelector("head");
-    if (!head) return;
-    const s = (dataObj && dataObj.settings) || {};
-    const h = (dataObj && dataObj.home) || {};
-    const title = s.pageTitle || "Wai Phyo Aung | Civil & Construction Engineer";
-    const ogTitle = (s.ogTitle || "").trim() || title;
-    const ogDesc = (s.ogDescription || "").trim() || (h.lead || "Civil & Construction Engineer portfolio");
-    const ogUrl = safeUrl(s.ogUrl || "");
-    const ogImage = safeUrl(s.ogImage || "");
-
-    const titleEl = doc.querySelector("title");
-    if (titleEl) titleEl.textContent = title;
-
-    const upsertMeta = (attr, key, val) => {
-      let el = head.querySelector(`meta[${attr}="${key}"]`);
-      if (!val) {
-        if (stripEmpty && el) el.remove();
-        else if (el) el.setAttribute("content", "");
-        return;
-      }
-      if (!el) {
-        el = document.createElement("meta");
-        el.setAttribute(attr, key);
-        head.appendChild(el);
-      }
-      el.setAttribute("content", val);
-    };
-
-    upsertMeta("name", "description", ogDesc);
-    upsertMeta("property", "og:type", "website");
-    upsertMeta("property", "og:title", ogTitle);
-    upsertMeta("property", "og:description", ogDesc);
-    upsertMeta("property", "og:url", ogUrl);
-    upsertMeta("property", "og:image", ogImage);
-    upsertMeta("name", "twitter:card", "summary_large_image");
-    upsertMeta("name", "twitter:title", ogTitle);
-    upsertMeta("name", "twitter:description", ogDesc);
-    upsertMeta("name", "twitter:image", ogImage);
+    rootEl.style.setProperty("--base-font-size", Math.min(20, Math.max(14, Number(t.fontSize) || 16)) + "px");
+    rootEl.style.setProperty("--body-line-height", String(Math.min(2.2, Math.max(1.2, Number(t.lineHeight) || 1.65))));
+    rootEl.style.setProperty("--para-gap", Math.min(2.0, Math.max(0.4, Number(t.paraGap) || 1.0)) + "em");
+    rootEl.style.setProperty("--align-body", normAlign(t.bodyAlign) || "left");
+    rootEl.style.setProperty("--align-heading", normAlign(t.headingAlign) || "left");
+    rootEl.style.setProperty("--align-list", normAlign(t.listAlign) || "left");
+    if (document.body) document.body.classList.toggle("hyphens-on", t.autoHyphens !== false);
   }
 
   function buildCvButtonHTML(variantClass = "cv-btn") {
@@ -3130,40 +2065,99 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     const rawUrl = String(s.cvUrl || "").trim();
     const href = safeUrl(rawUrl);
     if (!href) return "";
-    const isIdb = rawUrl.startsWith("idb://");
     const isExternal = /^https?:\/\//i.test(rawUrl);
     const fname = String(s.cvFilename || "Wai-Phyo-Aung-CV.pdf").trim() || "Wai-Phyo-Aung-CV.pdf";
     const label = s.cvLabel || "Download CV (PDF)";
-    if (isIdb) {
-      return `<button type="button" class="btn ${variantClass}" data-cv-download>${ICON_DOWNLOAD}<span>${esc(label)}</span></button>`;
-    }
     return `<a class="btn ${variantClass}" href="${esc(href)}" ${isExternal ? 'target="_blank" rel="noopener noreferrer"' : `download="${esc(fname)}"`}>${ICON_DOWNLOAD}<span>${esc(label)}</span></a>`;
   }
 
-  function bindCvButtons(scopeEl) {
-    if (!scopeEl) return;
-    scopeEl.querySelectorAll("[data-cv-download]").forEach(btn => {
-      btn.addEventListener("click", async () => {
-        const raw = String((siteData.settings || {}).cvUrl || "");
-        const blobUrl = await resolveIdbUrl(raw);
-        if (!blobUrl) { toast("Staged CV PDF not found in this browser — re-upload in Admin", "err"); return; }
-        const a = document.createElement("a");
-        a.href = blobUrl;
-        a.download = (siteData.settings || {}).cvFilename || "Wai-Phyo-Aung-CV.pdf";
-        a.click();
-      });
+  function getCooldownMs(mode) {
+    if (mode === "30m") return 30 * 60 * 1000;
+    if (mode === "1h") return 60 * 60 * 1000;
+    if (mode === "24h") return 24 * 60 * 60 * 1000;
+    return 0;
+  }
+
+  async function dispatchEmailNotification(trigger, payload) {
+    const n = siteData.notifications;
+    if (!n || !n.enabled) return false;
+    const provider = n.provider || "formsubmit";
+    const subject = payload.subject || `[Portfolio Alert] ${trigger}`;
+    const bodyObj = Object.assign({ _subject: subject, trigger, timestamp: new Date().toISOString(), siteUrl: location.href }, payload);
+    try {
+      let res;
+      if (provider === "formsubmit") {
+        const target = (n.formsubmitTarget || n.recipientEmail || "").trim();
+        if (!target) return false;
+        res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(target)}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(Object.assign({ _template: "table", _captcha: "false" }, bodyObj))
+        });
+      } else if (provider === "web3forms") {
+        const key = (n.web3formsKey || "").trim();
+        if (!key) return false;
+        res = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(Object.assign({ access_key: key, subject }, bodyObj))
+        });
+      } else if (provider === "formspree") {
+        const ep = (n.endpoint || "").trim();
+        if (!ep) return false;
+        res = await fetch(ep, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(bodyObj)
+        });
+      } else if (provider === "emailjs") {
+        const sid = (n.emailjsServiceId || "").trim();
+        const tid = (n.emailjsTemplateId || "").trim();
+        const pkey = (n.emailjsPublicKey || "").trim();
+        if (!sid || !tid || !pkey) return false;
+        res = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            service_id: sid,
+            template_id: tid,
+            user_id: pkey,
+            template_params: Object.assign(n.recipientEmail ? { to_email: n.recipientEmail } : {}, bodyObj)
+          })
+        });
+      }
+      return !!(res && res.ok);
+    } catch { return false; }
+  }
+
+  function maybeNotifyVisit(pageName) {
+    const n = siteData.notifications;
+    if (!n || !n.enabled) return;
+    if (n.ignoreAdminPreview !== false && location.protocol === "file:") return;
+    if (n.oncePerSession !== false && sessionStorage.getItem(NOTIFY_SESS_KEY)) return;
+    const cdMs = getCooldownMs(n.cooldown);
+    if (cdMs > 0 && Date.now() - Number(localStorage.getItem(NOTIFY_LAST_KEY) || 0) < cdMs) return;
+    sessionStorage.setItem(NOTIFY_SESS_KEY, "1");
+    localStorage.setItem(NOTIFY_LAST_KEY, String(Date.now()));
+    let ref = "Direct";
+    try { if (document.referrer) ref = new URL(document.referrer).hostname || "Direct"; } catch {}
+    dispatchEmailNotification("Visit", {
+      subject: `[Portfolio Visit] Page: ${pageName}`,
+      page: pageName,
+      referrer: ref,
+      device: window.innerWidth <= 800 ? "Mobile" : "Desktop",
+      viewport: `${window.innerWidth}x${window.innerHeight}`
     });
   }
 
-  /* ---------------- PUBLIC RENDER ---------------- */
   function renderAll() {
-    document.documentElement.style.setProperty("--collapsed-lines", String(Number(siteData.settings.collapsedLines) || 5));
-    applyTypographyCSS(document.documentElement, siteData, true);
-    syncMetaTags(document, siteData, false);
-    document.getElementById("site-brand-name").textContent = siteData.settings.brandName || "WAI PHYO AUNG, REA";
-    document.getElementById("site-brand-sub").textContent = siteData.settings.brandSub || "Civil & Construction Engineer";
-    document.getElementById("footer-left").textContent = siteData.settings.footerLeft || "© 2026 Wai Phyo Aung · Civil & Construction Engineer";
-
+    const s = siteData.settings || {};
+    document.documentElement.style.setProperty("--collapsed-lines", String(Number(s.collapsedLines) || 5));
+    applyTypographyCSS(document.documentElement, siteData);
+    document.title = s.pageTitle || "Wai Phyo Aung | Civil & Construction Engineer";
+    document.getElementById("site-brand-name").textContent = s.brandName || "WAI PHYO AUNG, REA";
+    document.getElementById("site-brand-sub").textContent = s.brandSub || "Civil & Construction Engineer";
+    document.getElementById("footer-left").textContent = s.footerLeft || "© 2026 Wai Phyo Aung · Civil & Construction Engineer";
     renderHome();
     renderAbout();
     renderExperience();
@@ -3215,7 +2209,6 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
       el.addEventListener("click", e => { e.preventDefault(); showPage(el.dataset.nav); });
     });
     document.querySelectorAll("#home [data-go-top]").forEach(b => b.addEventListener("click", scrollTopSmooth));
-    bindCvButtons(document.getElementById("home"));
   }
 
   function renderAbout() {
@@ -3250,9 +2243,7 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     document.querySelectorAll("#about [data-go-top]").forEach(b => b.addEventListener("click", scrollTopSmooth));
   }
 
-  function getVisibleMediaCount() {
-    return window.innerWidth <= 800 ? 1 : 3;
-  }
+  function getVisibleMediaCount() { return window.innerWidth <= 800 ? 1 : 3; }
 
   function deriveScope(r) {
     if (r.snapshotNote && r.snapshotNote.trim()) return r.snapshotNote.trim();
@@ -3272,38 +2263,17 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
   }
 
   function getSnapshotRenderRows() {
-    const mode = siteData.settings.snapshotMode || "roles";
+    const mode = (siteData.settings || {}).snapshotMode || "roles";
     if (mode === "custom" && Array.isArray(siteData.snapshotRows)) {
-      return siteData.snapshotRows
-        .filter(row => row && row.visible !== false)
-        .map(row => ({
-          cols: [row.col1 || "", row.col2 || "", row.col3 || "", row.col4 || ""],
-          targetId: (row.targetRoleId || "").trim()
-        }));
-    }
-    return (siteData.roles || [])
-      .filter(r => r.showInSnapshot !== false)
-      .map(r => ({
-        cols: getSnapshotRoleCols(r),
-        targetId: r.id
+      return siteData.snapshotRows.filter(row => row && row.visible !== false).map(row => ({
+        cols: [row.col1 || "", row.col2 || "", row.col3 || "", row.col4 || ""],
+        targetId: (row.targetRoleId || "").trim()
       }));
-  }
-
-  function ensureCustomSnapshotRows() {
-    if (!Array.isArray(siteData.snapshotRows) || !siteData.snapshotRows.length) {
-      siteData.snapshotRows = (siteData.roles || []).map((r, i) => {
-        const cols = getSnapshotRoleCols(r);
-        return {
-          id: "sr-" + Date.now() + "-" + i,
-          col1: cols[0],
-          col2: cols[1],
-          col3: cols[2],
-          col4: cols[3],
-          targetRoleId: r.id,
-          visible: r.showInSnapshot !== false
-        };
-      });
     }
+    return (siteData.roles || []).filter(r => r.showInSnapshot !== false).map(r => ({
+      cols: getSnapshotRoleCols(r),
+      targetId: r.id
+    }));
   }
 
   function jumpToRole(roleId) {
@@ -3318,7 +2288,7 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
 
   function renderExperience() {
     const intro = siteData.experienceIntro;
-    const s = siteData.settings;
+    const s = siteData.settings || {};
     const visCount = getVisibleMediaCount();
     const fixedMode = s.uniformFixedHeight !== false;
     const showSnap = s.showSnapshot !== false;
@@ -3326,35 +2296,23 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     const snapHint = (s.snapshotHint !== undefined ? s.snapshotHint : "Select any role to jump directly").trim();
     const snapDensity = s.snapshotDensity === "comfortable" ? "density-comfortable" : "density-compact";
     const snapStyle = s.snapshotStyle === "striped" ? "style-striped" : (s.snapshotStyle === "bordered" ? "style-bordered" : "");
-    const headers = (Array.isArray(s.snapshotHeaders) && s.snapshotHeaders.length === 4)
-      ? s.snapshotHeaders
-      : ["Position", "Company & Country", "Project/Scope", "Period"];
-    const visCols = (Array.isArray(s.snapshotCols) && s.snapshotCols.length === 4)
-      ? s.snapshotCols
-      : [true, true, true, true];
-    const colAligns = (Array.isArray(s.snapshotColAlign) && s.snapshotColAlign.length === 4)
-      ? s.snapshotColAlign
-      : ["left", "left", "left", "left"];
+    const headers = (Array.isArray(s.snapshotHeaders) && s.snapshotHeaders.length === 4) ? s.snapshotHeaders : ["Position", "Company & Country", "Project/Scope", "Period"];
+    const visCols = (Array.isArray(s.snapshotCols) && s.snapshotCols.length === 4) ? s.snapshotCols : [true, true, true, true];
+    const colAligns = (Array.isArray(s.snapshotColAlign) && s.snapshotColAlign.length === 4) ? s.snapshotColAlign : ["left", "left", "left", "left"];
     const colClasses = ["snap-pos", "snap-co", "snap-scope", "snap-period"];
     const snapRows = getSnapshotRenderRows();
     const introAlign = getSectionAlign("expIntro", "heading");
 
     let snapshotHTML = "";
     if (showSnap && snapRows.length && visCols.some(Boolean)) {
-      const theadCells = headers
-        .map((h, ci) => visCols[ci] ? `<th class="${alignClass(colAligns[ci])}">${esc(h)}</th>` : "")
-        .join("");
-
+      const theadCells = headers.map((h, ci) => visCols[ci] ? `<th class="${alignClass(colAligns[ci])}">${esc(h)}</th>` : "").join("");
       const desktopRows = snapRows.map(row => {
         const hasJump = !!row.targetId && (siteData.roles || []).some(role => role.id === row.targetId);
-        const tds = row.cols
-          .map((val, ci) => visCols[ci] ? `<td class="${colClasses[ci]} ${alignClass(colAligns[ci])}">${esc(val)}</td>` : "")
-          .join("");
+        const tds = row.cols.map((val, ci) => visCols[ci] ? `<td class="${colClasses[ci]} ${alignClass(colAligns[ci])}">${esc(val)}</td>` : "").join("");
         return hasJump
           ? `<tr class="snapshot-row" data-jump="${esc(row.targetId)}" tabindex="0" role="button" aria-label="Jump to ${esc(row.cols[0])}">${tds}</tr>`
           : `<tr class="snapshot-row no-jump">${tds}</tr>`;
       }).join("");
-
       const mobileCards = snapRows.map((row, i) => {
         const hasJump = !!row.targetId && (siteData.roles || []).some(role => role.id === row.targetId);
         const inner = `
@@ -3366,21 +2324,15 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
           </div>
           ${hasJump ? `<span style="color:var(--teal);font-weight:800">&darr;</span>` : ""}
         `;
-        return hasJump
-          ? `<button type="button" class="snap-m-card" data-jump="${esc(row.targetId)}">${inner}</button>`
-          : `<div class="snap-m-card no-jump">${inner}</div>`;
+        return hasJump ? `<button type="button" class="snap-m-card" data-jump="${esc(row.targetId)}">${inner}</button>` : `<div class="snap-m-card no-jump">${inner}</div>`;
       }).join("");
-
       snapshotHTML = `
         <div class="snapshot-card ${esc(snapDensity)} ${esc(snapStyle)}" id="career-snapshot">
           <div class="snapshot-head">
             <h3>${esc(snapTitle)}</h3>
             ${snapHint ? `<span class="snapshot-hint"><span class="snap-hint-dot" aria-hidden="true"></span><span>${esc(snapHint)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"></path><polyline points="18 13 12 19 6 13"></polyline></svg></span>` : ""}
           </div>
-          <table class="snapshot-table">
-            <thead><tr>${theadCells}</tr></thead>
-            <tbody>${desktopRows}</tbody>
-          </table>
+          <table class="snapshot-table"><thead><tr>${theadCells}</tr></thead><tbody>${desktopRows}</tbody></table>
           <div class="snapshot-mobile">${mobileCards}</div>
         </div>
       `;
@@ -3390,10 +2342,8 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
       const isExp = !!expandedRoles[r.id];
       const companyLine = r.country ? `${r.company} · ${r.country}` : r.company;
       const pills = (r.pills || []).length ? `<div class="entry-pills">${r.pills.map(p => `<span class="pill">${esc(p)}</span>`).join("")}</div>` : "";
-      const sumAlign = resolveAlign(r.summaryAlign, "expSummary", "body");
-      const bulAlign = resolveAlign(r.bulletsAlign, "expBullets", "list");
-      const summary = r.summary ? `<p class="${alignClass(sumAlign)}">${esc(r.summary)}</p>` : "";
-      const bullets = (r.bullets || []).length ? `<ul class="${alignClass(bulAlign)}">${r.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>` : "";
+      const summary = r.summary ? `<p class="${alignClass(resolveAlign(r.summaryAlign, "expSummary", "body"))}">${esc(r.summary)}</p>` : "";
+      const bullets = (r.bullets || []).length ? `<ul class="${alignClass(resolveAlign(r.bulletsAlign, "expBullets", "list"))}">${r.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>` : "";
 
       let mediaHTML = "";
       if (r.media && r.media.length) {
@@ -3402,7 +2352,6 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
         if (start >= total) start = 0;
         const count = Math.min(visCount, total);
         const showArrows = total > count;
-
         const tiles = [];
         for (let i = 0; i < count; i++) {
           const mIdx = (start + i) % total;
@@ -3411,64 +2360,31 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
           const isLast = i === count - 1;
           const mSrc = safeUrl(m.src);
           const posterSrc = safeUrl(m.poster) || (m.type === "video" ? getYouTubeThumb(m.src) : "");
-
           let stageInner = "";
           if (m.type === "video") {
-            if (posterSrc) {
-              stageInner = `<img src="${esc(posterSrc)}" alt="${esc(m.alt || m.caption)}"><div class="play-badge"><div class="play-circle">${ICON_PLAY}</div></div>`;
-            } else if (mSrc && !mSrc.startsWith("idb://") && !getEmbedUrl(mSrc)) {
-              stageInner = `<video src="${esc(mSrc)}" muted preload="metadata" playsinline></video><div class="play-badge"><div class="play-circle">${ICON_PLAY}</div></div>`;
-            } else {
-              stageInner = `<div class="media-empty-tile is-video">${ICON_VIDEO}</div><div class="play-badge"><div class="play-circle">${ICON_PLAY}</div></div>`;
-            }
+            if (posterSrc) stageInner = `<img src="${esc(posterSrc)}" alt="${esc(m.alt || m.caption)}"><div class="play-badge"><div class="play-circle">${ICON_PLAY}</div></div>`;
+            else if (mSrc && !getEmbedUrl(mSrc)) stageInner = `<video src="${esc(mSrc)}" muted preload="metadata" playsinline></video><div class="play-badge"><div class="play-circle">${ICON_PLAY}</div></div>`;
+            else stageInner = `<div class="media-empty-tile is-video">${ICON_VIDEO}</div><div class="play-badge"><div class="play-circle">${ICON_PLAY}</div></div>`;
           } else {
-            if (mSrc && !mSrc.startsWith("idb://")) {
-              stageInner = `<img src="${esc(mSrc)}" alt="${esc(m.alt || m.caption)}">`;
-            } else {
-              stageInner = `<div class="media-empty-tile">${ICON_PHOTO}</div>`;
-            }
+            stageInner = mSrc ? `<img src="${esc(mSrc)}" alt="${esc(m.alt || m.caption)}">` : `<div class="media-empty-tile">${ICON_PHOTO}</div>`;
           }
-
-          const leftBtn = (showArrows && isFirst)
-            ? `<button type="button" class="car-arrow prev" data-car-prev="${esc(r.id)}" aria-label="Previous media"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg></button>`
-            : "";
-          const rightBtn = (showArrows && isLast)
-            ? `<button type="button" class="car-arrow next" data-car-next="${esc(r.id)}" aria-label="Next media"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></button>`
-            : "";
-
-          tiles.push(`
-            <figure class="media-item" data-lb-role="${rIdx}" data-lb-media="${mIdx}" tabindex="0" role="button" aria-label="Enlarge ${esc(m.caption)}">
-              <div class="media-stage">${leftBtn}${stageInner}${rightBtn}</div>
-              <figcaption>${esc(m.caption)}</figcaption>
-            </figure>
-          `);
+          const leftBtn = (showArrows && isFirst) ? `<button type="button" class="car-arrow prev" data-car-prev="${esc(r.id)}" aria-label="Previous media"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg></button>` : "";
+          const rightBtn = (showArrows && isLast) ? `<button type="button" class="car-arrow next" data-car-next="${esc(r.id)}" aria-label="Next media"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></button>` : "";
+          tiles.push(`<figure class="media-item" data-lb-role="${rIdx}" data-lb-media="${mIdx}" tabindex="0" role="button" aria-label="Enlarge ${esc(m.caption)}"><div class="media-stage">${leftBtn}${stageInner}${rightBtn}</div><figcaption>${esc(m.caption)}</figcaption></figure>`);
         }
-
         const endNum = ((start + count - 1) % total) + 1;
         const counter = showArrows ? (count === 1 ? `${start + 1} / ${total}` : `${start + 1}–${endNum} / ${total}`) : "";
-        mediaHTML = `
-          <div class="media-carousel-wrap">
-            <div class="media-carousel">${tiles.join("")}</div>
-            ${counter ? `<div class="car-counter">${counter}</div>` : ""}
-          </div>
-        `;
+        mediaHTML = `<div class="media-carousel-wrap"><div class="media-carousel">${tiles.join("")}</div>${counter ? `<div class="car-counter">${counter}</div>` : ""}</div>`;
       }
 
       return `
         <article class="entry ${isExp ? "expanded" : ""}" id="role-${esc(r.id)}" data-role-id="${esc(r.id)}">
           <div class="entry-head">
-            <div>
-              <h3>${esc(r.title)}</h3>
-              <div class="company">${esc(companyLine)}</div>
-              ${r.project ? `<div class="muted">${esc(r.project)}</div>` : ""}
-            </div>
+            <div><h3>${esc(r.title)}</h3><div class="company">${esc(companyLine)}</div>${r.project ? `<div class="muted">${esc(r.project)}</div>` : ""}</div>
             <div class="date">${esc(r.dates)}</div>
           </div>
           ${pills}
-          <div class="entry-text-body ${fixedMode ? "mode-fixed" : "mode-auto"}" id="det-${esc(r.id)}">
-            ${summary}
-            ${bullets}
-          </div>
+          <div class="entry-text-body ${fixedMode ? "mode-fixed" : "mode-auto"}" id="det-${esc(r.id)}">${summary}${bullets}</div>
           <div class="readmore-row" id="rm-${esc(r.id)}"></div>
           ${mediaHTML}
         </article>
@@ -3483,9 +2399,7 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
       </div>
       ${snapshotHTML}
       ${rolesHTML}
-      <div class="page-bottom-bar">
-        <button type="button" class="top-pill-btn" data-go-top>&uarr; Top</button>
-      </div>
+      <div class="page-bottom-bar"><button type="button" class="top-pill-btn" data-go-top>&uarr; Top</button></div>
     `;
 
     document.querySelectorAll("#experience [data-jump]").forEach(el => {
@@ -3494,13 +2408,8 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
       el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
     });
     document.querySelectorAll("#experience [data-go-top]").forEach(b => b.addEventListener("click", scrollTopSmooth));
-
-    document.querySelectorAll("[data-car-prev]").forEach(btn => {
-      btn.addEventListener("click", e => { e.stopPropagation(); shiftCarousel(btn.dataset.carPrev, -1); });
-    });
-    document.querySelectorAll("[data-car-next]").forEach(btn => {
-      btn.addEventListener("click", e => { e.stopPropagation(); shiftCarousel(btn.dataset.carNext, 1); });
-    });
+    document.querySelectorAll("[data-car-prev]").forEach(btn => btn.addEventListener("click", e => { e.stopPropagation(); shiftCarousel(btn.dataset.carPrev, -1); }));
+    document.querySelectorAll("[data-car-next]").forEach(btn => btn.addEventListener("click", e => { e.stopPropagation(); shiftCarousel(btn.dataset.carNext, 1); }));
     document.querySelectorAll("[data-lb-role]").forEach(tile => {
       const open = () => openMediaLightbox(Number(tile.dataset.lbRole), Number(tile.dataset.lbMedia));
       tile.addEventListener("click", open);
@@ -3511,42 +2420,33 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
   function measureOverflows() {
     const exp = document.getElementById("experience");
     if (!exp || !exp.classList.contains("active")) return;
-
     (siteData.roles || []).forEach(r => {
       const det = document.getElementById("det-" + r.id);
       const row = document.getElementById("rm-" + r.id);
       if (!det || !row) return;
       const isExp = !!expandedRoles[r.id];
-
       if (isExp) {
         det.classList.remove("has-overflow");
         row.innerHTML = `<button type="button" class="readmore-btn" aria-expanded="true" data-toggle-role="${esc(r.id)}">Show less ${ICON_CHEV_DOWN}</button>`;
       } else {
         const overflows = det.scrollHeight > det.clientHeight + 4;
         det.classList.toggle("has-overflow", overflows);
-        row.innerHTML = overflows
-          ? `<button type="button" class="readmore-btn" aria-expanded="false" data-toggle-role="${esc(r.id)}">Read more ${ICON_CHEV_DOWN}</button>`
-          : "";
+        row.innerHTML = overflows ? `<button type="button" class="readmore-btn" aria-expanded="false" data-toggle-role="${esc(r.id)}">Read more ${ICON_CHEV_DOWN}</button>` : "";
       }
-
       const btn = row.querySelector("[data-toggle-role]");
-      if (btn) {
-        btn.addEventListener("click", () => {
-          expandedRoles[r.id] = !expandedRoles[r.id];
-          const card = document.getElementById("role-" + r.id);
-          if (card) card.classList.toggle("expanded", !!expandedRoles[r.id]);
-          measureOverflows();
-        });
-      }
+      if (btn) btn.addEventListener("click", () => {
+        expandedRoles[r.id] = !expandedRoles[r.id];
+        const card = document.getElementById("role-" + r.id);
+        if (card) card.classList.toggle("expanded", !!expandedRoles[r.id]);
+        measureOverflows();
+      });
     });
   }
 
   function shiftCarousel(roleId, delta) {
     const role = (siteData.roles || []).find(r => r.id === roleId);
     if (!role || !role.media || !role.media.length) return;
-    const total = role.media.length;
-    const cur = carouselOffsets[roleId] || 0;
-    carouselOffsets[roleId] = (cur + delta + total) % total;
+    carouselOffsets[roleId] = ((carouselOffsets[roleId] || 0) + delta + role.media.length) % role.media.length;
     renderExperience();
     requestAnimationFrame(measureOverflows);
   }
@@ -3557,7 +2457,7 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     const cats = ["All", ...new Set(visibleCerts.map(c => c.category || "Other"))];
     if (!cats.includes(activeCertFilter)) activeCertFilter = "All";
     const filteredCerts = activeCertFilter === "All" ? visibleCerts : visibleCerts.filter(c => (c.category || "Other") === activeCertFilter);
-    const layoutClass = "layout-" + (siteData.settings.certLayout || "grid3");
+    const layoutClass = "layout-" + ((siteData.settings || {}).certLayout || "grid3");
     const introAlign = getSectionAlign("qualIntro", "heading");
     const listAlign = getSectionAlign("qualLists", "list");
     const nzbcAlign = getSectionAlign("qualNzbc", "body");
@@ -3566,9 +2466,7 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     const certGalleryHTML = visibleCerts.length ? `
       <div class="cert-section" id="certificate-gallery">
         <h3 class="section-title" style="margin-bottom:6px">${esc(q.certGalleryTitle || "Certificate Gallery")}</h3>
-        <div class="cert-filters">
-          ${cats.map(cat => `<button type="button" class="cert-chip ${cat === activeCertFilter ? "active" : ""}" data-cert-cat="${esc(cat)}">${esc(cat)}</button>`).join("")}
-        </div>
+        <div class="cert-filters">${cats.map(cat => `<button type="button" class="cert-chip ${cat === activeCertFilter ? "active" : ""}" data-cert-cat="${esc(cat)}">${esc(cat)}</button>`).join("")}</div>
         <div class="cert-grid ${esc(layoutClass)}">
           ${filteredCerts.map((c, idx) => {
             const cSrc = safeUrl(c.src);
@@ -3599,12 +2497,7 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
         <p class="lead ${alignClass(introAlign)} ${blockAlignClass(introAlign)}">${esc(q.lead)}</p>
       </div>
       <div class="grid2">
-        ${(q.groups || []).map(g => `
-          <div class="card qual-group ${alignClass(listAlign)}">
-            <h3 class="${alignClass(listAlign)}">${esc(g.title)}</h3>
-            <ul class="${alignClass(listAlign)}">${(g.items || []).map(i => `<li>${esc(i)}</li>`).join("")}</ul>
-          </div>
-        `).join("")}
+        ${(q.groups || []).map(g => `<div class="card qual-group ${alignClass(listAlign)}"><h3 class="${alignClass(listAlign)}">${esc(g.title)}</h3><ul class="${alignClass(listAlign)}">${(g.items || []).map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>`).join("")}
       </div>
       <div class="card qual-group ${alignClass(nzbcAlign)}">
         <h3 class="${alignClass(nzbcAlign)}">${esc(q.nzbcTitle)}</h3>
@@ -3619,17 +2512,13 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
         <p class="${alignClass(ctaAlign)}">${esc(q.ctaText)}</p>
         <a class="btn secondary" href="#experience" data-nav="experience">${esc(q.ctaBtn)}</a>
       </div>
-      <div class="page-bottom-bar">
-        <button type="button" class="top-pill-btn" data-go-top>&uarr; Top</button>
-      </div>
+      <div class="page-bottom-bar"><button type="button" class="top-pill-btn" data-go-top>&uarr; Top</button></div>
     `;
 
     const ctaBtn = document.querySelector("#qualifications [data-nav]");
     if (ctaBtn) ctaBtn.addEventListener("click", e => { e.preventDefault(); showPage(ctaBtn.dataset.nav); });
     document.querySelectorAll("#qualifications [data-go-top]").forEach(b => b.addEventListener("click", scrollTopSmooth));
-    document.querySelectorAll("[data-cert-cat]").forEach(chip => {
-      chip.onclick = () => { activeCertFilter = chip.dataset.certCat; renderQualifications(); };
-    });
+    document.querySelectorAll("[data-cert-cat]").forEach(chip => { chip.onclick = () => { activeCertFilter = chip.dataset.certCat; renderQualifications(); }; });
     document.querySelectorAll("[data-lb-cert]").forEach(card => {
       const open = () => openCertLightbox(filteredCerts, Number(card.dataset.lbCert));
       card.addEventListener("click", open);
@@ -3639,11 +2528,12 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
 
   function renderContact() {
     const c = siteData.contact;
+    const s = siteData.settings || {};
     const email = (c.email || "").trim();
     const phone = (c.phone || "").trim();
     const linkedin = (c.linkedin || "").trim();
-    const showForm = siteData.settings.showContactForm !== false;
-    const cvContactBtn = (siteData.settings.cvShowOnContact !== false) ? buildCvButtonHTML("secondary") : "";
+    const showForm = s.showContactForm !== false;
+    const cvContactBtn = (s.cvShowOnContact !== false) ? buildCvButtonHTML("secondary") : "";
     const introAlign = getSectionAlign("contactIntro", "heading");
     const cardAlign = getSectionAlign("contactCard", "body");
     const detAlign = getSectionAlign("contactDetails", "body");
@@ -3692,14 +2582,12 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
       </div>
       ${formHTML}
     `;
-    bindCvButtons(document.getElementById("contact"));
 
     const form = document.getElementById("public-inquiry-form");
     if (form) {
       form.onsubmit = async e => {
         e.preventDefault();
         const entry = {
-          id: "inq-" + Date.now(),
           ts: new Date().toISOString(),
           name: document.getElementById("inq-name").value.trim(),
           email: document.getElementById("inq-email").value.trim(),
@@ -3713,13 +2601,8 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
         const submitBtn = document.getElementById("inq-submit-btn");
         submitBtn.disabled = true;
 
-        // Save locally for immediate testing/visibility inside Admin CMS
-        const list = loadInquiries();
-        list.unshift(entry);
-        saveInquiries(list);
-
-        const endpoint = (siteData.settings.formEndpoint || "").trim();
-        let remoteOk = false;
+        const endpoint = (s.formEndpoint || "").trim();
+        let sent = false;
         if (endpoint) {
           try {
             const res = await fetch(endpoint, {
@@ -3727,13 +2610,11 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
               headers: { "Content-Type": "application/json", Accept: "application/json" },
               body: JSON.stringify(entry)
             });
-            remoteOk = res.ok;
-          } catch { remoteOk = false; }
+            sent = res.ok;
+          } catch { sent = false; }
         }
-
-        // Trigger switchable email notification on inquiry if enabled
         if (siteData.notifications && siteData.notifications.enabled && siteData.notifications.notifyOnInquiry !== false) {
-          dispatchEmailNotification("Contact Inquiry", {
+          const nSent = await dispatchEmailNotification("Contact Inquiry", {
             subject: `[Portfolio Inquiry] from ${entry.name}`,
             page: "contact",
             name: entry.name,
@@ -3743,16 +2624,15 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
             company: entry.company,
             location: entry.location,
             message: entry.message
-          }).catch(() => {});
+          });
+          sent = sent || nSent;
         }
 
         submitBtn.disabled = false;
         form.reset();
         fb.className = "form-msg ok";
-        let html = remoteOk
-          ? "Thank you — your message has been sent."
-          : "Thank you — your message has been recorded.";
-        if (!endpoint && email) {
+        let html = sent ? "Thank you — your message has been sent." : "Thank you — your message has been recorded.";
+        if (!endpoint && !sent && email) {
           const mailtoBody = encodeURIComponent(`Name: ${entry.name}\nJob Title: ${entry.jobTitle}\nCompany: ${entry.company}\nLocation: ${entry.location}\nPhone: ${entry.phone}\nEmail: ${entry.email}\n\n${entry.message}`);
           html += ` <a href="mailto:${esc(email)}?subject=${encodeURIComponent("Portfolio Inquiry from " + entry.name)}&body=${mailtoBody}" style="font-weight:800;margin-left:6px">Open in Email App &nearr;</a>`;
         }
@@ -3761,23 +2641,16 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     }
   }
 
-  /* ---------------- LIGHTBOX (MEDIA + CERTIFICATES WITH ZOOM) ---------------- */
-  async function openMediaLightbox(rIdx, mIdx) {
-    lbMode = "media";
-    lbRoleIdx = rIdx;
-    lbMediaIdx = mIdx;
-    lbZoom = 1;
-    await renderLightbox();
+  function openMediaLightbox(rIdx, mIdx) {
+    lbMode = "media"; lbRoleIdx = rIdx; lbMediaIdx = mIdx; lbZoom = 1;
+    renderLightbox();
     document.getElementById("lightbox").classList.add("open");
     document.body.style.overflow = "hidden";
   }
 
-  async function openCertLightbox(certList, cIdx) {
-    lbMode = "cert";
-    lbCertList = certList;
-    lbCertIdx = cIdx;
-    lbZoom = 1;
-    await renderLightbox();
+  function openCertLightbox(certList, cIdx) {
+    lbMode = "cert"; lbCertList = certList; lbCertIdx = cIdx; lbZoom = 1;
+    renderLightbox();
     document.getElementById("lightbox").classList.add("open");
     document.body.style.overflow = "hidden";
   }
@@ -3788,7 +2661,7 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     document.getElementById("lb-zoom-reset").textContent = `${Math.round(lbZoom * 100)}%`;
   }
 
-  async function renderLightbox() {
+  function renderLightbox() {
     const stage = document.getElementById("lb-stage");
     const zoomBar = document.getElementById("lb-zoom-bar");
     const linkEl = document.getElementById("lb-link");
@@ -3800,20 +2673,11 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
       const c = lbCertList[lbCertIdx];
       if (!c) return;
       const cSrc = safeUrl(c.src);
-      if (cSrc) {
-        stage.innerHTML = `<img src="${esc(cSrc)}" alt="${esc(c.title)}">`;
-        zoomBar.classList.add("open");
-        applyLbZoom();
-      } else {
-        stage.innerHTML = `<div class="lb-empty-stage">${ICON_CERT}<strong>${esc(c.title)}</strong><span>${esc(c.issuer || "")}</span></div>`;
-        zoomBar.classList.remove("open");
-      }
+      if (cSrc) { stage.innerHTML = `<img src="${esc(cSrc)}" alt="${esc(c.title)}">`; zoomBar.classList.add("open"); applyLbZoom(); }
+      else { stage.innerHTML = `<div class="lb-empty-stage">${ICON_CERT}<strong>${esc(c.title)}</strong><span>${esc(c.issuer || "")}</span></div>`; zoomBar.classList.remove("open"); }
       document.getElementById("lb-company").textContent = c.title;
       document.getElementById("lb-text").textContent = [c.issuer, c.credId, c.year, c.note].filter(Boolean).join(" · ") + ` (${lbCertIdx + 1} / ${lbCertList.length})`;
-      if (c.verifyUrl && safeUrl(c.verifyUrl)) {
-        linkEl.href = safeUrl(c.verifyUrl);
-        linkEl.style.display = "inline-block";
-      }
+      if (c.verifyUrl && safeUrl(c.verifyUrl)) { linkEl.href = safeUrl(c.verifyUrl); linkEl.style.display = "inline-block"; }
       const multi = lbCertList.length > 1;
       document.getElementById("lb-prev").style.display = multi ? "flex" : "none";
       document.getElementById("lb-next").style.display = multi ? "flex" : "none";
@@ -3823,30 +2687,17 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     const role = siteData.roles[lbRoleIdx];
     if (!role || !role.media || !role.media[lbMediaIdx]) return;
     const m = role.media[lbMediaIdx];
-    const resolved = await resolveIdbUrl(m.src);
+    const mSrc = safeUrl(m.src);
     const embedUrl = m.type === "video" ? getEmbedUrl(m.src) : "";
-
     if (m.type === "video") {
       zoomBar.classList.remove("open");
-      if (embedUrl) {
-        stage.innerHTML = `<iframe src="${esc(embedUrl)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(m.caption)}"></iframe>`;
-      } else if (resolved) {
-        const poster = safeUrl(m.poster);
-        stage.innerHTML = `<video id="lb-video" controls autoplay playsinline ${poster ? `poster="${esc(poster)}"` : ""} src="${esc(resolved)}"></video>`;
-      } else {
-        stage.innerHTML = `<div class="lb-empty-stage">${ICON_VIDEO}<strong>${esc(m.caption)}</strong></div>`;
-      }
+      if (embedUrl) stage.innerHTML = `<iframe src="${esc(embedUrl)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(m.caption)}"></iframe>`;
+      else if (mSrc) { const poster = safeUrl(m.poster); stage.innerHTML = `<video id="lb-video" controls autoplay playsinline ${poster ? `poster="${esc(poster)}"` : ""} src="${esc(mSrc)}"></video>`; }
+      else stage.innerHTML = `<div class="lb-empty-stage">${ICON_VIDEO}<strong>${esc(m.caption)}</strong></div>`;
     } else {
-      if (resolved) {
-        stage.innerHTML = `<img src="${esc(resolved)}" alt="${esc(m.alt || m.caption)}">`;
-        zoomBar.classList.add("open");
-        applyLbZoom();
-      } else {
-        stage.innerHTML = `<div class="lb-empty-stage">${ICON_PHOTO}<strong>${esc(m.caption)}</strong></div>`;
-        zoomBar.classList.remove("open");
-      }
+      if (mSrc) { stage.innerHTML = `<img src="${esc(mSrc)}" alt="${esc(m.alt || m.caption)}">`; zoomBar.classList.add("open"); applyLbZoom(); }
+      else { stage.innerHTML = `<div class="lb-empty-stage">${ICON_PHOTO}<strong>${esc(m.caption)}</strong></div>`; zoomBar.classList.remove("open"); }
     }
-
     document.getElementById("lb-company").textContent = role.company;
     document.getElementById("lb-text").textContent = `${m.caption} (${lbMediaIdx + 1} / ${role.media.length})`;
     const multi = role.media.length > 1;
@@ -3864,12 +2715,11 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     if (lbMode === "cert") {
       if (!lbCertList.length) return;
       lbCertIdx = (lbCertIdx + delta + lbCertList.length) % lbCertList.length;
-      renderLightbox();
-      return;
+    } else {
+      const role = siteData.roles[lbRoleIdx];
+      if (!role || !role.media || !role.media.length) return;
+      lbMediaIdx = (lbMediaIdx + delta + role.media.length) % role.media.length;
     }
-    const role = siteData.roles[lbRoleIdx];
-    if (!role || !role.media || !role.media.length) return;
-    lbMediaIdx = (lbMediaIdx + delta + role.media.length) % role.media.length;
     renderLightbox();
   }
 
@@ -3879,1729 +2729,21 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     document.body.style.overflow = "";
   }
 
-  /* ---------------- BUILT-IN PHOTO EDITOR MODAL ---------------- */
-  function openPhotoEditor(src, onApply) {
-    if (!src) { toast("Upload a photo first to edit it", "err"); return; }
-    peCallback = onApply;
-    const img = new Image();
-    img.crossOrigin = "anonymous";
-    img.onload = () => {
-      peImg = img;
-      resetPEState();
-      document.getElementById("pe-modal").classList.add("open");
-      drawPE();
-    };
-    img.onerror = () => {
-      toast("Cannot edit external image due to browser security — upload it locally first", "err");
-    };
-    img.src = src;
-  }
-
-  function resetPEState() {
-    peState = { ratio: "free", zoom: 1, panX: 0, panY: 0, rot: 0, flipH: false, flipV: false, bri: 100, con: 100, sat: 100 };
-    document.getElementById("pe-zoom").value = "1";
-    document.getElementById("pe-zoom-val").textContent = "1.0x";
-    document.getElementById("pe-bri").value = "100";
-    document.getElementById("pe-bri-val").textContent = "100%";
-    document.getElementById("pe-con").value = "100";
-    document.getElementById("pe-con-val").textContent = "100%";
-    document.getElementById("pe-sat").value = "100";
-    document.getElementById("pe-sat-val").textContent = "100%";
-    document.querySelectorAll("#pe-ratios .pe-chip").forEach(b => b.classList.toggle("active", b.dataset.ratio === "free"));
-    document.querySelectorAll("#pe-presets .pe-chip").forEach(b => b.classList.toggle("active", b.dataset.preset === "original"));
-  }
-
-  function getPECanvasSize() {
-    if (!peImg) return { w: 800, h: 500 };
-    const rotated = Math.abs(peState.rot) % 180 === 90;
-    const natW = rotated ? peImg.height : peImg.width;
-    const natH = rotated ? peImg.width : peImg.height;
-    const ratio = peState.ratio === "free" ? (natW / natH) : parseFloat(peState.ratio);
-    const maxW = 760, maxH = 480;
-    let w = maxW, h = Math.round(maxW / ratio);
-    if (h > maxH) {
-      h = maxH;
-      w = Math.round(maxH * ratio);
-    }
-    return { w: Math.max(120, w), h: Math.max(120, h) };
-  }
-
-  function renderPEOnCanvas(canvas, targetW, targetH, previewW = targetW) {
-    if (!peImg) return;
-    canvas.width = targetW;
-    canvas.height = targetH;
-    const ctx = canvas.getContext("2d");
-    ctx.fillStyle = "#ffffff";
-    ctx.fillRect(0, 0, targetW, targetH);
-
-    const rotated = Math.abs(peState.rot) % 180 === 90;
-    const natW = rotated ? peImg.height : peImg.width;
-    const natH = rotated ? peImg.width : peImg.height;
-    const baseScale = Math.max(targetW / natW, targetH / natH);
-    const drawScale = baseScale * peState.zoom;
-    const panScale = targetW / (previewW || targetW);
-
-    ctx.save();
-    ctx.filter = `brightness(${peState.bri}%) contrast(${peState.con}%) saturate(${peState.sat}%)`;
-    ctx.translate(targetW / 2 + peState.panX * panScale, targetH / 2 + peState.panY * panScale);
-    ctx.rotate((peState.rot * Math.PI) / 180);
-    ctx.scale((peState.flipH ? -1 : 1) * drawScale, (peState.flipV ? -1 : 1) * drawScale);
-    ctx.drawImage(peImg, -peImg.width / 2, -peImg.height / 2);
-    ctx.restore();
-  }
-
-  function drawPE() {
-    const canvas = document.getElementById("pe-canvas");
-    const { w, h } = getPECanvasSize();
-    renderPEOnCanvas(canvas, w, h, w);
-    updatePESizeEstimate();
-  }
-
-  function computePEOutputSpec() {
-    const mode = document.getElementById("pe-quality").value;
-    const maxDim = mode === "hd" ? 1800 : 1200;
-    const quality = mode === "hd" ? 0.90 : 0.80;
-    const { w, h } = getPECanvasSize();
-    if (!peImg) return { outW: w, outH: h, previewW: w, quality };
-
-    const rotated = Math.abs(peState.rot) % 180 === 90;
-    const natW = rotated ? peImg.height : peImg.width;
-    const natH = rotated ? peImg.width : peImg.height;
-    const previewBaseScale = Math.max(w / natW, h / natH);
-    const srcCropW = w / (previewBaseScale * peState.zoom);
-    const srcCropH = h / (previewBaseScale * peState.zoom);
-    const outScale = Math.min(1, maxDim / Math.max(srcCropW, srcCropH));
-    return {
-      outW: Math.max(1, Math.round(srcCropW * outScale)),
-      outH: Math.max(1, Math.round(srcCropH * outScale)),
-      previewW: w,
-      quality
-    };
-  }
-
-  function getPEOutputDataUrl() {
-    if (!peImg) return "";
-    const { outW, outH, previewW, quality } = computePEOutputSpec();
-    const outCanvas = document.createElement("canvas");
-    renderPEOnCanvas(outCanvas, outW, outH, previewW);
-    return outCanvas.toDataURL("image/jpeg", quality);
-  }
-
-  function updatePESizeEstimate() {
-    try {
-      const { outW, outH } = computePEOutputSpec();
-      const dataUrl = getPEOutputDataUrl();
-      if (!dataUrl) return;
-      const kb = Math.round((dataUrl.length * 0.75) / 1024);
-      document.getElementById("pe-size-est").textContent = `Output: ${outW}×${outH} px (~${kb} KB)`;
-    } catch {}
-  }
-
-  function closePE() {
-    document.getElementById("pe-modal").classList.remove("open");
-    peImg = null;
-    peCallback = null;
-  }
-
-  /* ---------------- ROUTING ---------------- */
   function showPage(name) {
-    if (name === "admin") { openAdminEntry(); return; }
     const pages = [...document.querySelectorAll(".page")];
     const links = [...document.querySelectorAll("[data-page]")];
     const target = document.getElementById(name) || document.getElementById("home");
     pages.forEach(p => p.classList.toggle("active", p === target));
     links.forEach(a => a.classList.toggle("active", a.dataset.page === target.id));
     if (location.hash !== "#" + target.id) history.replaceState(null, "", "#" + target.id);
-    recordVisit(target.id);
     maybeNotifyVisit(target.id);
     window.scrollTo({ top: 0, behavior: "smooth" });
     if (target.id === "experience") requestAnimationFrame(measureOverflows);
   }
 
-  /* ---------------- ADMIN ACCESS & CMS ---------------- */
-  function openAdminEntry() {
-    const savedPass = localStorage.getItem(PASS_KEY);
-    if (!savedPass || authUnlocked) { openCMS(); return; }
-    const body = document.getElementById("auth-body");
-    body.innerHTML = `
-      <form id="pass-form">
-        <div class="cms-field">
-          <label for="pass-input">Local Admin Passcode</label>
-          <input id="pass-input" type="password" required placeholder="Enter passcode">
-        </div>
-        <p id="pass-err" style="color:#c0402a;font-size:.82rem;margin:0 0 10px;display:none"></p>
-        <button type="submit" class="btn primary" style="width:100%">Unlock Admin CMS</button>
-      </form>
-    `;
-    document.getElementById("auth-modal").classList.add("open");
-    document.getElementById("pass-form").onsubmit = e => {
-      e.preventDefault();
-      if (btoa(document.getElementById("pass-input").value) === savedPass) {
-        authUnlocked = true;
-        document.getElementById("auth-modal").classList.remove("open");
-        openCMS();
-      } else {
-        const err = document.getElementById("pass-err");
-        err.textContent = "Incorrect passcode.";
-        err.style.display = "block";
-      }
-    };
-  }
-
-  function openCMS() {
-    document.getElementById("cms-modal").classList.add("open");
-    document.body.style.overflow = "hidden";
-    switchCMSTab(currentCMSTab);
-  }
-
-  function closeCMS() {
-    document.getElementById("cms-modal").classList.remove("open");
-    document.body.style.overflow = "";
-    renderAll();
-  }
-
-  function switchCMSTab(tab) {
-    currentCMSTab = tab;
-    document.querySelectorAll(".cms-tab").forEach(b => b.classList.toggle("active", b.dataset.cms === tab));
-    const body = document.getElementById("cms-body");
-    if (tab === "home") renderCMSHome(body);
-    else if (tab === "about") renderCMSAbout(body);
-    else if (tab === "experience") renderCMSExperience(body);
-    else if (tab === "qualifications") renderCMSQualifications(body);
-    else if (tab === "contact") renderCMSContact(body);
-    else if (tab === "typography") renderCMSTypography(body);
-    else if (tab === "visitors") renderCMSVisitors(body);
-    else if (tab === "publish") renderCMSPublish(body);
-  }
-
-  function bindInput(el, setter) {
-    el.addEventListener("input", () => { setter(el.value); setDirty(true); });
-  }
-
-  function renderCMSHome(body) {
-    const h = siteData.home;
-    const s = siteData.settings;
-    const sec = ensureTypography().sections;
-    const isStagedCv = String(s.cvUrl || "").startsWith("idb://");
-    body.innerHTML = `
-      <div class="cms-card">
-        <h4 style="margin:0 0 12px;color:var(--teal-dark)">Header &amp; Site Title</h4>
-        <div class="cms-row-3">
-          <div class="cms-field"><label>Brand Name</label><input id="f-brand" value="${esc(s.brandName)}"></div>
-          <div class="cms-field"><label>Brand Subtitle</label><input id="f-sub" value="${esc(s.brandSub)}"></div>
-          <div class="cms-field"><label>Browser Tab Title</label><input id="f-title" value="${esc(s.pageTitle)}"></div>
-        </div>
-      </div>
-      <div class="cms-card">
-        <h4 style="margin:0 0 8px;color:var(--teal-dark)">Link Preview / Open Graph (LinkedIn, WhatsApp &amp; Email)</h4>
-        <p class="small muted" style="margin-top:0">Use full <code>https://...</code> GitHub Pages URLs for the live site and preview image (recommended 1200×630 JPG/PNG under 300 KB). Changes are baked into <code>index.html</code> when you export or publish.</p>
-        <div class="cms-field"><label>Preview Title (og:title)</label><input id="s-og-title" value="${esc(s.ogTitle || "")}" placeholder="${esc(s.pageTitle)}"></div>
-        <div class="cms-field"><label>Preview Description (og:description)</label><textarea id="s-og-desc" style="min-height:60px">${esc(s.ogDescription || "")}</textarea></div>
-        <div class="cms-row">
-          <div class="cms-field"><label>Live Site URL (og:url)</label><input id="s-og-url" value="${esc(s.ogUrl || "")}" placeholder="https://username.github.io/portfolio/"></div>
-          <div class="cms-field"><label>Preview Image URL (og:image)</label><input id="s-og-img" value="${esc(s.ogImage || "")}" placeholder="https://username.github.io/portfolio/media/link-preview.jpg"></div>
-        </div>
-      </div>
-      <div class="cms-card">
-        <div class="toggle-row">
-          <div>
-            <h4 style="margin:0;color:var(--teal-dark)">Download CV Button</h4>
-            <div class="small muted">Switch the Download CV (PDF) button on or off across Home and Contact.</div>
-          </div>
-          <label class="switch-wrap">
-            <span class="status-badge ${s.showCvButton ? "on" : "off"}" id="cv-badge">${s.showCvButton ? "ON" : "OFF"}</span>
-            <input type="checkbox" class="switch-input" id="cv-enabled" ${s.showCvButton ? "checked" : ""}>
-            <span class="switch-track"></span>
-          </label>
-        </div>
-        <div class="cms-row">
-          <div class="cms-field"><label>Button Label</label><input id="cv-label" value="${esc(s.cvLabel || "Download CV (PDF)")}"></div>
-          <div class="cms-field">
-            <label style="display:flex;align-items:center;gap:8px;cursor:pointer;margin-top:24px">
-              <input type="checkbox" id="cv-on-contact" style="width:auto" ${s.cvShowOnContact !== false ? "checked" : ""}>
-              Also show button on Contact page
-            </label>
-          </div>
-        </div>
-        <div class="cms-field">
-          <label>PDF Path or External Link (e.g. <code>media/Wai-Phyo-Aung-CV.pdf</code> or Google Drive link)</label>
-          <input id="cv-url" value="${isStagedCv ? "" : esc(s.cvUrl || "")}" placeholder="${isStagedCv ? `Staged: ${esc(s.cvFilename || "cv.pdf")}` : "media/Wai-Phyo-Aung-CV.pdf"}">
-        </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-          <label class="cms-btn primary" style="cursor:pointer">+ Upload PDF (staged for GitHub)<input type="file" accept="application/pdf,.pdf" hidden id="up-cv"></label>
-          ${s.cvUrl ? `<button type="button" class="cms-btn danger" id="rm-cv">Clear CV File</button>` : ""}
-          ${isStagedCv ? `<span class="small muted">Staged locally as <strong>${esc(s.cvFilename || "cv.pdf")}</strong> — auto-uploads to <code>media/</code> via Publish to GitHub.</span>` : ""}
-        </div>
-      </div>
-      <div class="cms-card">
-        <div class="field-label-row" style="margin-bottom:10px">
-          <h4 style="margin:0;color:var(--teal-dark)">Hero Section</h4>
-          ${buildAlignBarHTML("sec-homeHero", sec.homeHero, { allowAuto: true })}
-        </div>
-        <div class="cms-field"><label>Eyebrow</label><input id="h-eye" value="${esc(h.eyebrow)}"></div>
-        <div class="cms-row">
-          <div class="cms-field"><label>Headline Line 1</label><input id="h-l1" value="${esc(h.headlineLine1)}"></div>
-          <div class="cms-field"><label>Headline Line 2</label><input id="h-l2" value="${esc(h.headlineLine2)}"></div>
-        </div>
-        <div class="cms-field">
-          <div class="field-label-row"><label>Lead Text</label>${buildAlignBarHTML("sec-homeLead", sec.homeLead, { allowAuto: true })}</div>
-          <textarea id="h-lead">${esc(h.lead)}</textarea>
-        </div>
-        <div class="cms-field">
-          <div class="field-label-row"><label>Intro Body</label>${buildAlignBarHTML("sec-homeBody", sec.homeBody, { allowAuto: true })}</div>
-          <textarea id="h-body">${esc(h.body)}</textarea>
-        </div>
-        <div class="cms-row">
-          <div class="cms-field"><label>Primary Button</label><input id="h-b1" value="${esc(h.primaryBtn)}"></div>
-          <div class="cms-field"><label>Secondary Button</label><input id="h-b2" value="${esc(h.secondaryBtn)}"></div>
-        </div>
-      </div>
-      <div class="cms-card">
-        <h4 style="margin:0 0 12px;color:var(--teal-dark)">Home Photos</h4>
-        <div class="cms-row">
-          <div>
-            ${h.profilePhoto ? `<img class="cms-photo-prev" src="${esc(safeUrl(h.profilePhoto))}" alt="Profile preview">` : ""}
-            <label class="cms-drop">Upload Profile Photo<input type="file" accept="image/*" hidden id="up-prof"></label>
-            <div class="cms-field"><label>Or Image URL / media/ path</label><input id="h-prof-url" value="${esc(h.profilePhoto)}"></div>
-            <div style="display:flex;gap:6px;flex-wrap:wrap">
-              ${h.profilePhoto ? `<button type="button" class="cms-btn primary" id="ed-prof">Edit Photo</button><button type="button" class="cms-btn danger" id="rm-prof">Remove</button>` : ""}
-            </div>
-          </div>
-          <div>
-            ${h.featuredPhoto ? `<img class="cms-photo-prev" src="${esc(safeUrl(h.featuredPhoto))}" alt="Featured preview">` : ""}
-            <label class="cms-drop">Upload Featured Project Photo<input type="file" accept="image/*" hidden id="up-feat"></label>
-            <div class="cms-field"><label>Or Image URL / media/ path</label><input id="h-feat-url" value="${esc(h.featuredPhoto)}"></div>
-            <div style="display:flex;gap:6px;flex-wrap:wrap">
-              ${h.featuredPhoto ? `<button type="button" class="cms-btn primary" id="ed-feat">Edit Photo</button><button type="button" class="cms-btn danger" id="rm-feat">Remove</button>` : ""}
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="cms-card">
-        <h4 style="margin:0 0 12px;color:var(--teal-dark)">4 Stat Cards</h4>
-        ${h.stats.map((st, i) => `
-          <div class="cms-row">
-            <div class="cms-field"><label>Stat ${i + 1} Value</label><input data-st-v="${i}" value="${esc(st.value)}"></div>
-            <div class="cms-field"><label>Stat ${i + 1} Label</label><input data-st-l="${i}" value="${esc(st.label)}"></div>
-          </div>
-        `).join("")}
-      </div>
-      <div class="cms-card">
-        <div class="field-label-row" style="margin-bottom:10px">
-          <div class="cms-field" style="flex:1;margin:0"><label>Section Heading</label><input id="h-ctitle" value="${esc(h.contribTitle)}"></div>
-          <div style="padding-top:18px">${buildAlignBarHTML("sec-homeContribs", sec.homeContribs, { allowAuto: true })}</div>
-        </div>
-        ${h.contribs.map((c, i) => `
-          <div class="cms-row">
-            <div class="cms-field"><label>Card ${i + 1} Title</label><input data-c-t="${i}" value="${esc(c.title)}"></div>
-            <div class="cms-field"><label>Card ${i + 1} Text</label><input data-c-x="${i}" value="${esc(c.text)}"></div>
-          </div>
-        `).join("")}
-      </div>
-    `;
-    bindInput(document.getElementById("f-brand"), v => s.brandName = v);
-    bindInput(document.getElementById("f-sub"), v => s.brandSub = v);
-    bindInput(document.getElementById("f-title"), v => s.pageTitle = v);
-    bindInput(document.getElementById("s-og-title"), v => s.ogTitle = v);
-    bindInput(document.getElementById("s-og-desc"), v => s.ogDescription = v);
-    bindInput(document.getElementById("s-og-url"), v => s.ogUrl = v);
-    bindInput(document.getElementById("s-og-img"), v => s.ogImage = v);
-    bindInput(document.getElementById("cv-label"), v => s.cvLabel = v);
-    bindInput(document.getElementById("cv-url"), v => s.cvUrl = v);
-    document.getElementById("cv-enabled").onchange = e => {
-      s.showCvButton = e.target.checked;
-      const badge = document.getElementById("cv-badge");
-      badge.textContent = s.showCvButton ? "ON" : "OFF";
-      badge.className = "status-badge " + (s.showCvButton ? "on" : "off");
-      setDirty(true);
-    };
-    document.getElementById("cv-on-contact").onchange = e => { s.cvShowOnContact = e.target.checked; setDirty(true); };
-    document.getElementById("up-cv").onchange = async e => {
-      const f = e.target.files[0]; if (!f) return;
-      if (f.size > 25 * 1024 * 1024) { toast("PDF >25 MB — host externally and paste link instead", "err"); return; }
-      const key = "cv-" + Date.now();
-      const ok = await idbPut(key, f);
-      if (!ok) { toast("Could not stage PDF locally in this browser", "err"); return; }
-      s.cvUrl = "idb://" + key;
-      s.cvFilename = slugFileName(f.name, "pdf");
-      saveDraft(true); renderCMSHome(body);
-    };
-    const rmCv = document.getElementById("rm-cv");
-    if (rmCv) rmCv.onclick = () => { s.cvUrl = ""; s.cvFilename = ""; saveDraft(true); renderCMSHome(body); };
-    bindInput(document.getElementById("h-eye"), v => h.eyebrow = v);
-    bindInput(document.getElementById("h-l1"), v => h.headlineLine1 = v);
-    bindInput(document.getElementById("h-l2"), v => h.headlineLine2 = v);
-    bindInput(document.getElementById("h-lead"), v => h.lead = v);
-    bindInput(document.getElementById("h-body"), v => h.body = v);
-    bindInput(document.getElementById("h-b1"), v => h.primaryBtn = v);
-    bindInput(document.getElementById("h-b2"), v => h.secondaryBtn = v);
-    bindInput(document.getElementById("h-prof-url"), v => h.profilePhoto = v);
-    bindInput(document.getElementById("h-feat-url"), v => h.featuredPhoto = v);
-    bindInput(document.getElementById("h-ctitle"), v => h.contribTitle = v);
-    document.querySelectorAll("[data-st-v]").forEach(el => bindInput(el, v => h.stats[el.dataset.stV].value = v));
-    document.querySelectorAll("[data-st-l]").forEach(el => bindInput(el, v => h.stats[el.dataset.stL].label = v));
-    document.querySelectorAll("[data-c-t]").forEach(el => bindInput(el, v => h.contribs[el.dataset.cT].title = v));
-    document.querySelectorAll("[data-c-x]").forEach(el => bindInput(el, v => h.contribs[el.dataset.cX].text = v));
-    bindAlignBars(body, (key, val) => {
-      if (key.startsWith("sec-")) {
-        ensureTypography().sections[key.slice(4)] = val;
-        setDirty(true); renderHome();
-      }
-    });
-
-    document.getElementById("up-prof").onchange = async e => {
-      const f = e.target.files[0]; if (!f) return;
-      h.profilePhoto = await compressImage(f, 1200, 0.82); saveDraft(true); renderCMSHome(body);
-    };
-    document.getElementById("up-feat").onchange = async e => {
-      const f = e.target.files[0]; if (!f) return;
-      h.featuredPhoto = await compressImage(f, 1400, 0.82); saveDraft(true); renderCMSHome(body);
-    };
-    const edP = document.getElementById("ed-prof");
-    if (edP) edP.onclick = () => openPhotoEditor(h.profilePhoto, url => { h.profilePhoto = url; saveDraft(true); renderCMSHome(body); });
-    const edF = document.getElementById("ed-feat");
-    if (edF) edF.onclick = () => openPhotoEditor(h.featuredPhoto, url => { h.featuredPhoto = url; saveDraft(true); renderCMSHome(body); });
-    const rmP = document.getElementById("rm-prof");
-    if (rmP) rmP.onclick = () => { h.profilePhoto = ""; saveDraft(true); renderCMSHome(body); };
-    const rmF = document.getElementById("rm-feat");
-    if (rmF) rmF.onclick = () => { h.featuredPhoto = ""; saveDraft(true); renderCMSHome(body); };
-  }
-
-  function renderCMSAbout(body) {
-    const a = siteData.about;
-    const sec = ensureTypography().sections;
-    if (!Array.isArray(a.paragraphAligns)) a.paragraphAligns = [];
-    body.innerHTML = `
-      <div class="cms-card">
-        <div class="cms-field"><label>Eyebrow</label><input id="a-eye" value="${esc(a.eyebrow)}"></div>
-        <div class="cms-field"><label>Heading</label><input id="a-h" value="${esc(a.heading)}"></div>
-        <div class="cms-field">
-          <div class="field-label-row"><label>Lead</label>${buildAlignBarHTML("sec-aboutIntro", sec.aboutIntro, { allowAuto: true })}</div>
-          <textarea id="a-lead">${esc(a.lead)}</textarea>
-        </div>
-      </div>
-      <div class="cms-card">
-        <div class="cms-card-head">
-          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-            <strong>Bio Paragraphs</strong>
-            ${buildAlignBarHTML("sec-aboutBio", sec.aboutBio, { allowAuto: true })}
-          </div>
-          <button type="button" class="cms-btn primary" id="a-add-p">+ Add Paragraph</button>
-        </div>
-        ${a.paragraphs.map((p, i) => `
-          <div class="cms-field">
-            <div class="field-label-row">
-              <label>Paragraph ${i + 1}</label>
-              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
-                ${buildAlignBarHTML(`pa-${i}`, a.paragraphAligns[i] || "", { allowAuto: true })}
-                <button type="button" class="cms-btn danger" data-del-p="${i}">Delete</button>
-              </div>
-            </div>
-            <textarea data-p-idx="${i}">${esc(p)}</textarea>
-          </div>
-        `).join("")}
-      </div>
-      <div class="cms-card">
-        <div class="cms-field"><label>Approach Title</label><input id="a-at" value="${esc(a.approachTitle)}"></div>
-        <div class="cms-field">
-          <div class="field-label-row"><label>Approach Text</label>${buildAlignBarHTML("sec-aboutApproach", sec.aboutApproach, { allowAuto: true })}</div>
-          <textarea id="a-ax">${esc(a.approachText)}</textarea>
-        </div>
-        <div class="cms-field"><label>Community Title</label><input id="a-ct" value="${esc(a.communityTitle)}"></div>
-        <div class="cms-field">
-          <div class="field-label-row"><label>Community Involvement (one per line)</label>${buildAlignBarHTML("sec-aboutCommunity", sec.aboutCommunity, { allowAuto: true })}</div>
-          <textarea id="a-com" style="min-height:95px">${esc(a.community.join("\n"))}</textarea>
-        </div>
-      </div>
-      <div class="cms-card">
-        ${a.photo ? `<img class="cms-photo-prev" src="${esc(safeUrl(a.photo))}" alt="Volunteering preview">` : ""}
-        <label class="cms-drop">Upload Personal / Volunteering Photo<input type="file" accept="image/*" hidden id="up-about"></label>
-        <div class="cms-field"><label>Or Image URL / media/ path</label><input id="a-purl" value="${esc(a.photo)}"></div>
-        <div style="display:flex;gap:6px;flex-wrap:wrap">
-          ${a.photo ? `<button type="button" class="cms-btn primary" id="ed-about">Edit Photo</button><button type="button" class="cms-btn danger" id="rm-about">Remove Photo</button>` : ""}
-        </div>
-      </div>
-    `;
-    bindInput(document.getElementById("a-eye"), v => a.eyebrow = v);
-    bindInput(document.getElementById("a-h"), v => a.heading = v);
-    bindInput(document.getElementById("a-lead"), v => a.lead = v);
-    bindInput(document.getElementById("a-at"), v => a.approachTitle = v);
-    bindInput(document.getElementById("a-ax"), v => a.approachText = v);
-    bindInput(document.getElementById("a-ct"), v => a.communityTitle = v);
-    bindInput(document.getElementById("a-com"), v => a.community = v.split("\n").map(x => x.trim()).filter(Boolean));
-    bindInput(document.getElementById("a-purl"), v => a.photo = v);
-    document.querySelectorAll("[data-p-idx]").forEach(el => bindInput(el, v => a.paragraphs[el.dataset.pIdx] = v));
-    document.getElementById("a-add-p").onclick = () => { a.paragraphs.push(""); a.paragraphAligns.push(""); setDirty(true); renderCMSAbout(body); };
-    document.querySelectorAll("[data-del-p]").forEach(el => {
-      el.onclick = () => {
-        const idx = Number(el.dataset.delP);
-        a.paragraphs.splice(idx, 1);
-        a.paragraphAligns.splice(idx, 1);
-        setDirty(true); renderCMSAbout(body);
-      };
-    });
-    bindAlignBars(body, (key, val) => {
-      if (key.startsWith("sec-")) {
-        ensureTypography().sections[key.slice(4)] = val;
-      } else if (key.startsWith("pa-")) {
-        a.paragraphAligns[Number(key.slice(3))] = val;
-      }
-      setDirty(true); renderAbout();
-    });
-    document.getElementById("up-about").onchange = async e => {
-      const f = e.target.files[0]; if (!f) return;
-      a.photo = await compressImage(f, 1400, 0.82); saveDraft(true); renderCMSAbout(body);
-    };
-    const edA = document.getElementById("ed-about");
-    if (edA) edA.onclick = () => openPhotoEditor(a.photo, url => { a.photo = url; saveDraft(true); renderCMSAbout(body); });
-    const rmA = document.getElementById("rm-about");
-    if (rmA) rmA.onclick = () => { a.photo = ""; saveDraft(true); renderCMSAbout(body); };
-  }
-
-  function renderCMSExperience(body) {
-    if (activeRoleIdx >= siteData.roles.length) activeRoleIdx = 0;
-    const r = siteData.roles[activeRoleIdx];
-    const s = siteData.settings;
-    const headers = (Array.isArray(s.snapshotHeaders) && s.snapshotHeaders.length === 4)
-      ? s.snapshotHeaders
-      : (s.snapshotHeaders = ["Position", "Company & Country", "Project/Scope", "Period"]);
-    const visCols = (Array.isArray(s.snapshotCols) && s.snapshotCols.length === 4)
-      ? s.snapshotCols
-      : (s.snapshotCols = [true, true, true, true]);
-    const colAligns = (Array.isArray(s.snapshotColAlign) && s.snapshotColAlign.length === 4)
-      ? s.snapshotColAlign
-      : (s.snapshotColAlign = ["left", "left", "left", "left"]);
-    const snapMode = s.snapshotMode || "roles";
-    if (snapMode === "custom") ensureCustomSnapshotRows();
-    const keepScrollAndRender = () => {
-      const st = body.scrollTop;
-      renderExperience();
-      requestAnimationFrame(measureOverflows);
-      renderCMSExperience(body);
-      body.scrollTop = st;
-    };
-
-    const roleSelectOpts = (selectedId) =>
-      `<option value="" ${!selectedId ? "selected" : ""}>No jump link</option>` +
-      siteData.roles.map((role, idx) => `<option value="${esc(role.id)}" ${selectedId === role.id ? "selected" : ""}>${idx + 1}. ${esc(role.title)} (${esc(role.company.slice(0, 18))})</option>`).join("");
-
-    const snapHeaderCfgHTML = headers.map((h, ci) => `
-      <th>
-        <div class="snap-col-cfg">
-          <input type="text" data-sh-txt="${ci}" value="${esc(h)}" placeholder="Column ${ci + 1}">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:wrap">
-            <label style="display:flex;align-items:center;gap:4px;margin:0;font-size:.71rem;font-weight:700;cursor:pointer">
-              <input type="checkbox" data-sh-vis="${ci}" style="width:auto" ${visCols[ci] ? "checked" : ""}> Show
-            </label>
-            ${buildAlignBarHTML(`scol-${ci}`, colAligns[ci], { allowAuto: false })}
-          </div>
-        </div>
-      </th>
-    `).join("");
-
-    let snapRowsEditorHTML = "";
-    if (snapMode === "custom") {
-      snapRowsEditorHTML = (siteData.snapshotRows || []).map((row, i) => `
-        <tr class="${row.visible === false ? "is-hidden-row" : ""}">
-          <td style="text-align:center"><input type="checkbox" data-sr-vis="${i}" ${row.visible !== false ? "checked" : ""} title="Show row"></td>
-          <td><input type="text" data-sr-c="1" data-sr-i="${i}" value="${esc(row.col1 || "")}"></td>
-          <td><input type="text" data-sr-c="2" data-sr-i="${i}" value="${esc(row.col2 || "")}"></td>
-          <td><input type="text" data-sr-c="3" data-sr-i="${i}" value="${esc(row.col3 || "")}"></td>
-          <td><input type="text" data-sr-c="4" data-sr-i="${i}" value="${esc(row.col4 || "")}"></td>
-          <td style="min-width:140px"><select data-sr-jump="${i}">${roleSelectOpts(row.targetRoleId || "")}</select></td>
-          <td style="white-space:nowrap">
-            <button type="button" class="cms-btn" data-sr-mv="${i}" data-dir="-1" title="Move up">&uarr;</button>
-            <button type="button" class="cms-btn" data-sr-mv="${i}" data-dir="1" title="Move down">&darr;</button>
-            <button type="button" class="cms-btn danger" data-sr-del="${i}" title="Delete row">&times;</button>
-          </td>
-        </tr>
-      `).join("");
-    } else {
-      snapRowsEditorHTML = (siteData.roles || []).map((role, i) => {
-        const eff = getSnapshotRoleCols(role);
-        const hasOv = !!(role.snapshotTitle || role.snapshotCompany || role.snapshotPeriod);
-        return `
-          <tr class="${role.showInSnapshot === false ? "is-hidden-row" : ""}">
-            <td style="text-align:center"><input type="checkbox" data-rr-vis="${i}" ${role.showInSnapshot !== false ? "checked" : ""} title="Show in Snapshot"></td>
-            <td><input type="text" class="${role.snapshotTitle ? "is-override" : ""}" data-rr-f="title" data-rr-i="${i}" value="${esc(eff[0])}"></td>
-            <td><input type="text" class="${role.snapshotCompany ? "is-override" : ""}" data-rr-f="company" data-rr-i="${i}" value="${esc(eff[1])}"></td>
-            <td><input type="text" class="${role.snapshotNote ? "is-override" : ""}" data-rr-f="note" data-rr-i="${i}" value="${esc(eff[2])}"></td>
-            <td><input type="text" class="${role.snapshotPeriod ? "is-override" : ""}" data-rr-f="period" data-rr-i="${i}" value="${esc(eff[3])}"></td>
-            <td style="font-size:.73rem;color:var(--muted);white-space:nowrap">Role #${i + 1}</td>
-            <td style="white-space:nowrap">
-              <button type="button" class="cms-btn" data-mv-role="${i}" data-dir="-1" title="Move role up">&uarr;</button>
-              <button type="button" class="cms-btn" data-mv-role="${i}" data-dir="1" title="Move role down">&darr;</button>
-              ${hasOv ? `<button type="button" class="cms-btn" data-rr-reset="${i}" title="Sync back to role text">Reset</button>` : ""}
-            </td>
-          </tr>
-        `;
-      }).join("");
-    }
-
-    body.innerHTML = `
-      <div class="cms-card">
-        <div class="cms-card-head">
-          <h4 style="margin:0;color:var(--teal-dark)">Career Snapshot Table Editor</h4>
-          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:.82rem;font-weight:750;color:var(--teal-dark)">
-            <input type="checkbox" id="ex-snap-on" style="width:auto" ${s.showSnapshot !== false ? "checked" : ""}>
-            Show Table on Page
-          </label>
-        </div>
-        <div class="cms-row-3">
-          <div class="cms-field"><label>Snapshot Heading</label><input id="ex-snap-t" value="${esc(s.snapshotTitle || "Career Snapshot")}"></div>
-          <div class="cms-field"><label>Click Hint Badge (blank = hidden)</label><input id="ex-snap-hint" value="${esc(s.snapshotHint !== undefined ? s.snapshotHint : "Select any role to jump directly")}"></div>
-          <div class="cms-field">
-            <label>Row Data Mode</label>
-            <select id="ex-snap-mode">
-              <option value="roles" ${snapMode !== "custom" ? "selected" : ""}>Sync with Roles (Editable Overrides)</option>
-              <option value="custom" ${snapMode === "custom" ? "selected" : ""}>Custom Rows (Add / Delete / Reorder)</option>
-            </select>
-          </div>
-        </div>
-        <div class="cms-row">
-          <div class="cms-field">
-            <label>Table Density</label>
-            <select id="ex-snap-dens">
-              <option value="compact" ${s.snapshotDensity !== "comfortable" ? "selected" : ""}>Compact — Fit All Above the Fold</option>
-              <option value="comfortable" ${s.snapshotDensity === "comfortable" ? "selected" : ""}>Comfortable — Spacious</option>
-            </select>
-          </div>
-          <div class="cms-field">
-            <label>Table Visual Style</label>
-            <select id="ex-snap-style">
-              <option value="clean" ${(!s.snapshotStyle || s.snapshotStyle === "clean") ? "selected" : ""}>Clean Dividers</option>
-              <option value="striped" ${s.snapshotStyle === "striped" ? "selected" : ""}>Alternating Striped Rows</option>
-              <option value="bordered" ${s.snapshotStyle === "bordered" ? "selected" : ""}>Full Grid Borders</option>
-            </select>
-          </div>
-        </div>
-        <div class="cms-note" style="margin-bottom:10px">
-          ${snapMode === "custom"
-            ? `<strong>Custom Mode:</strong> Add, edit, reorder, hide, or delete snapshot rows freely without changing your detailed role cards below.`
-            : `<strong>Role Sync Mode:</strong> Edit any cell to customize how it displays inside the Career Snapshot table (highlighted teal = custom override). Click <strong>Reset</strong> on a row to sync back to its role details.`}
-        </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;justify-content:flex-end">
-          ${snapMode === "custom"
-            ? `<button type="button" class="cms-btn" id="sr-copy-roles">Copy / Reset from Roles</button><button type="button" class="cms-btn primary" id="sr-add-btn">+ Add Snapshot Row</button>`
-            : `<button type="button" class="cms-btn" id="rr-reset-all">Reset All Overrides</button>`}
-        </div>
-        <div class="cms-table-wrap">
-          <table class="snap-ed-table">
-            <thead>
-              <tr>
-                <th style="width:44px;text-align:center">Show</th>
-                ${snapHeaderCfgHTML}
-                <th style="min-width:110px">Jump Link</th>
-                <th style="width:116px">Order</th>
-              </tr>
-            </thead>
-            <tbody>${snapRowsEditorHTML}</tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="cms-card">
-        <h4 style="margin:0 0 12px;color:var(--teal-dark)">Role Card Display (Collapsed Lines)</h4>
-        <div class="cms-row">
-          <div class="cms-field">
-            <label>Collapsed Text Lines (Desktop &amp; Mobile): <strong id="ex-lines-lbl">${Number(s.collapsedLines) || 5} lines</strong></label>
-            <div style="display:flex;gap:10px;align-items:center">
-              <input type="range" id="ex-lines-rng" min="3" max="24" value="${Number(s.collapsedLines) || 5}" style="flex:1;accent-color:var(--teal)">
-              <input type="number" id="ex-lines-num" min="3" max="24" value="${Number(s.collapsedLines) || 5}" style="width:68px">
-            </div>
-          </div>
-          <div class="cms-field">
-            <label style="display:flex;align-items:center;gap:8px;cursor:pointer;margin-top:20px">
-              <input type="checkbox" id="ex-fixed-on" style="width:auto" ${s.uniformFixedHeight !== false ? "checked" : ""}>
-              Uniform fixed height on desktop (keep unchecked to fit short text tightly)
-            </label>
-          </div>
-        </div>
-      </div>
-
-      <div class="cms-card">
-        <div class="cms-card-head">
-          <strong>All Career Roles (${siteData.roles.length})</strong>
-          <button type="button" class="cms-btn primary" id="exp-add-role">+ Add Role</button>
-        </div>
-        <div class="cms-role-list">
-          ${siteData.roles.map((role, i) => `
-            <div class="cms-role-item ${i === activeRoleIdx ? "active" : ""}" data-sel-role="${i}">
-              <div>
-                <strong>${i + 1}. ${esc(role.title)}</strong>
-                <div style="font-size:.78rem;color:var(--muted)">${esc(role.company)} · ${esc(role.dates)}</div>
-              </div>
-              <div style="display:flex;gap:4px">
-                <button type="button" class="cms-btn" data-mv-role="${i}" data-dir="-1">&uarr;</button>
-                <button type="button" class="cms-btn" data-mv-role="${i}" data-dir="1">&darr;</button>
-                <button type="button" class="cms-btn danger" data-del-role="${i}">Delete</button>
-              </div>
-            </div>
-          `).join("")}
-        </div>
-      </div>
-
-      ${r ? `
-      <div class="cms-card">
-        <h4 style="margin:0 0 12px;color:var(--teal-dark)">Editing Role #${activeRoleIdx + 1}: ${esc(r.title)}</h4>
-        <div class="cms-row">
-          <div class="cms-field"><label>Job Title</label><input id="r-title" value="${esc(r.title)}"></div>
-          <div class="cms-field"><label>Date Range</label><input id="r-dates" value="${esc(r.dates)}"></div>
-        </div>
-        <div class="cms-row-3">
-          <div class="cms-field"><label>Company</label><input id="r-comp" value="${esc(r.company)}"></div>
-          <div class="cms-field"><label>Country</label><input id="r-ctry" value="${esc(r.country || "")}"></div>
-          <div class="cms-field"><label>Project Name (optional)</label><input id="r-proj" value="${esc(r.project || "")}"></div>
-        </div>
-        <div class="cms-row">
-          <div class="cms-field"><label>Project/Scope (shown in Career Snapshot table)</label><input id="r-snote" value="${esc(r.snapshotNote || "")}"></div>
-          <div class="cms-field"><label>Pills / Badges (comma separated)</label><input id="r-pills" value="${esc((r.pills || []).join(", "))}"></div>
-        </div>
-        <div class="cms-field">
-          <div class="field-label-row"><label>Overview Summary (optional)</label>${buildAlignBarHTML("role-sum-align", r.summaryAlign || "", { allowAuto: true })}</div>
-          <textarea id="r-sum">${esc(r.summary || "")}</textarea>
-        </div>
-        <div class="cms-field">
-          <div class="field-label-row"><label>Responsibilities (one bullet per line)</label>${buildAlignBarHTML("role-bul-align", r.bulletsAlign || "", { allowAuto: true })}</div>
-          <textarea id="r-bul" style="min-height:130px">${esc((r.bullets || []).join("\n"))}</textarea>
-        </div>
-      </div>
-
-      <div class="cms-card">
-        <div class="cms-card-head">
-          <strong>Company Media Gallery (${(r.media || []).length} items)</strong>
-          <div style="display:flex;gap:6px;flex-wrap:wrap">
-            <label class="cms-btn primary" style="cursor:pointer">+ Upload Photo(s)<input type="file" accept="image/*" multiple hidden id="r-up-photo"></label>
-            <label class="cms-btn primary" style="cursor:pointer">+ Upload MP4 Video<input type="file" accept="video/*" hidden id="r-up-video"></label>
-            <button type="button" class="cms-btn" id="r-add-purl">+ Photo URL</button>
-            <button type="button" class="cms-btn" id="r-add-vurl">+ Video / YouTube URL</button>
-          </div>
-        </div>
-        <div class="cms-note">First 3 items display immediately on the company card. Items #4+ are revealed cleanly with the &lt; &gt; arrows on the outer photos. Local MP4 videos are stored in browser IndexedDB until published to GitHub Pages.</div>
-        <div class="cms-media-grid">
-          ${(r.media || []).map((m, mIdx) => {
-            const thumbSrc = m.type === "photo" ? safeUrl(m.src) : (safeUrl(m.poster) || getYouTubeThumb(m.src));
-            const isStagedIdb = String(m.src || "").startsWith("idb://");
-            return `
-              <div class="cms-media-card">
-                <div class="cms-media-thumb">
-                  <span class="cms-badge ${mIdx < 3 ? "" : "hidden-slot"}">${mIdx < 3 ? `#${mIdx + 1} Visible` : `#${mIdx + 1} Behind Arrows`}</span>
-                  ${thumbSrc && !thumbSrc.startsWith("idb://") ? `<img src="${esc(thumbSrc)}" alt="">` : m.type === "video" ? "VIDEO" : "PHOTO"}
-                </div>
-                <div class="cms-field" style="margin:0"><label>Caption</label><input data-m-cap="${mIdx}" value="${esc(m.caption)}"></div>
-                <div class="cms-field" style="margin:0"><label>${m.type === "video" ? "YouTube / Vimeo / MP4 path" : "Image URL or media/ path"}</label><input data-m-src="${mIdx}" value="${isStagedIdb ? "" : esc(m.src || "")}" placeholder="${isStagedIdb ? `Staged: ${esc(m.filename || "video.mp4")}` : ""}"></div>
-                <div style="display:flex;gap:4px;justify-content:space-between;flex-wrap:wrap">
-                  <div style="display:flex;gap:4px">
-                    <button type="button" class="cms-btn" data-m-mv="${mIdx}" data-m-dir="-1">&larr;</button>
-                    <button type="button" class="cms-btn" data-m-mv="${mIdx}" data-m-dir="1">&rarr;</button>
-                    ${m.type === "photo" && m.src ? `<button type="button" class="cms-btn primary" data-m-edit="${mIdx}">Edit</button>` : ""}
-                  </div>
-                  <button type="button" class="cms-btn danger" data-m-del="${mIdx}">Delete</button>
-                </div>
-              </div>
-            `;
-          }).join("")}
-        </div>
-      </div>
-      ` : ""}
-    `;
-
-    // Snapshot Table Editor bindings
-    document.getElementById("ex-snap-on").onchange = e => { s.showSnapshot = e.target.checked; setDirty(true); renderExperience(); requestAnimationFrame(measureOverflows); };
-    bindInput(document.getElementById("ex-snap-t"), v => { s.snapshotTitle = v; renderExperience(); requestAnimationFrame(measureOverflows); });
-    bindInput(document.getElementById("ex-snap-hint"), v => { s.snapshotHint = v; renderExperience(); requestAnimationFrame(measureOverflows); });
-    document.getElementById("ex-snap-dens").onchange = e => { s.snapshotDensity = e.target.value; setDirty(true); renderExperience(); requestAnimationFrame(measureOverflows); };
-    document.getElementById("ex-snap-style").onchange = e => { s.snapshotStyle = e.target.value; setDirty(true); renderExperience(); requestAnimationFrame(measureOverflows); };
-    document.getElementById("ex-snap-mode").onchange = e => {
-      s.snapshotMode = e.target.value;
-      if (s.snapshotMode === "custom") ensureCustomSnapshotRows();
-      setDirty(true); keepScrollAndRender();
-    };
-    document.querySelectorAll("[data-sh-txt]").forEach(el => {
-      bindInput(el, v => { headers[Number(el.dataset.shTxt)] = v; renderExperience(); requestAnimationFrame(measureOverflows); });
-    });
-    document.querySelectorAll("[data-sh-vis]").forEach(el => {
-      el.onchange = () => { visCols[Number(el.dataset.shVis)] = el.checked; setDirty(true); renderExperience(); requestAnimationFrame(measureOverflows); };
-    });
-    bindAlignBars(body, (key, val) => {
-      if (key.startsWith("scol-")) {
-        colAligns[Number(key.slice(5))] = val || "left";
-      } else if (key === "role-sum-align" && r) {
-        r.summaryAlign = val;
-      } else if (key === "role-bul-align" && r) {
-        r.bulletsAlign = val;
-      }
-      setDirty(true); renderExperience(); requestAnimationFrame(measureOverflows);
-    });
-
-    if (snapMode === "custom") {
-      document.getElementById("sr-add-btn").onclick = () => {
-        siteData.snapshotRows.push({ id: "sr-" + Date.now(), col1: "New Position", col2: "Company · Country", col3: "Project / Scope", col4: "2026", targetRoleId: "", visible: true });
-        setDirty(true); keepScrollAndRender();
-      };
-      document.getElementById("sr-copy-roles").onclick = () => {
-        siteData.snapshotRows = [];
-        ensureCustomSnapshotRows();
-        setDirty(true); keepScrollAndRender();
-        toast("Snapshot rows refreshed from roles", "ok");
-      };
-      document.querySelectorAll("[data-sr-vis]").forEach(el => {
-        el.onchange = () => { siteData.snapshotRows[Number(el.dataset.srVis)].visible = el.checked; setDirty(true); keepScrollAndRender(); };
-      });
-      document.querySelectorAll("[data-sr-c]").forEach(el => {
-        bindInput(el, v => { siteData.snapshotRows[Number(el.dataset.srI)]["col" + el.dataset.srC] = v; renderExperience(); requestAnimationFrame(measureOverflows); });
-      });
-      document.querySelectorAll("[data-sr-jump]").forEach(el => {
-        el.onchange = () => { siteData.snapshotRows[Number(el.dataset.srJump)].targetRoleId = el.value; setDirty(true); renderExperience(); requestAnimationFrame(measureOverflows); };
-      });
-      document.querySelectorAll("[data-sr-mv]").forEach(btn => {
-        btn.onclick = () => {
-          const i = Number(btn.dataset.srMv), ni = i + Number(btn.dataset.dir);
-          if (ni < 0 || ni >= siteData.snapshotRows.length) return;
-          [siteData.snapshotRows[i], siteData.snapshotRows[ni]] = [siteData.snapshotRows[ni], siteData.snapshotRows[i]];
-          setDirty(true); keepScrollAndRender();
-        };
-      });
-      document.querySelectorAll("[data-sr-del]").forEach(btn => {
-        btn.onclick = () => { siteData.snapshotRows.splice(Number(btn.dataset.srDel), 1); setDirty(true); keepScrollAndRender(); };
-      });
-    } else {
-      const rrAll = document.getElementById("rr-reset-all");
-      if (rrAll) rrAll.onclick = () => {
-        siteData.roles.forEach(role => { delete role.snapshotTitle; delete role.snapshotCompany; delete role.snapshotPeriod; });
-        setDirty(true); keepScrollAndRender();
-        toast("Snapshot overrides cleared", "ok");
-      };
-      document.querySelectorAll("[data-rr-vis]").forEach(el => {
-        el.onchange = () => { siteData.roles[Number(el.dataset.rrVis)].showInSnapshot = el.checked; setDirty(true); keepScrollAndRender(); };
-      });
-      document.querySelectorAll("[data-rr-f]").forEach(el => {
-        el.addEventListener("input", () => {
-          const role = siteData.roles[Number(el.dataset.rrI)];
-          const f = el.dataset.rrF;
-          const v = el.value;
-          if (f === "title") role.snapshotTitle = (v === role.title) ? "" : v;
-          else if (f === "company") {
-            const defCo = role.country ? `${role.company} · ${role.country}` : role.company;
-            role.snapshotCompany = (v === defCo) ? "" : v;
-          } else if (f === "note") {
-            role.snapshotNote = v;
-            const roleNoteEl = document.getElementById("r-snote");
-            if (roleNoteEl && Number(el.dataset.rrI) === activeRoleIdx) roleNoteEl.value = v;
-          } else if (f === "period") role.snapshotPeriod = (v === role.dates) ? "" : v;
-          el.classList.toggle("is-override", (f === "title" && !!role.snapshotTitle) || (f === "company" && !!role.snapshotCompany) || (f === "note" && !!role.snapshotNote) || (f === "period" && !!role.snapshotPeriod));
-          setDirty(true); renderExperience(); requestAnimationFrame(measureOverflows);
-        });
-      });
-      document.querySelectorAll("[data-rr-reset]").forEach(btn => {
-        btn.onclick = () => {
-          const role = siteData.roles[Number(btn.dataset.rrReset)];
-          delete role.snapshotTitle; delete role.snapshotCompany; delete role.snapshotPeriod;
-          setDirty(true); keepScrollAndRender();
-        };
-      });
-    }
-
-    // Display settings bindings
-    document.getElementById("ex-fixed-on").onchange = e => { s.uniformFixedHeight = e.target.checked; setDirty(true); renderExperience(); requestAnimationFrame(measureOverflows); };
-    const applyLines = val => {
-      const n = Math.min(24, Math.max(3, parseInt(val, 10) || 5));
-      s.collapsedLines = n;
-      document.getElementById("ex-lines-lbl").textContent = `${n} lines`;
-      document.getElementById("ex-lines-rng").value = String(n);
-      document.getElementById("ex-lines-num").value = String(n);
-      document.documentElement.style.setProperty("--collapsed-lines", String(n));
-      setDirty(true);
-      requestAnimationFrame(measureOverflows);
-    };
-    document.getElementById("ex-lines-rng").oninput = e => applyLines(e.target.value);
-    document.getElementById("ex-lines-num").oninput = e => applyLines(e.target.value);
-
-    // Role list actions
-    document.querySelectorAll("[data-sel-role]").forEach(el => {
-      el.onclick = e => {
-        if (e.target.closest("button")) return;
-        activeRoleIdx = Number(el.dataset.selRole);
-        renderCMSExperience(body);
-      };
-    });
-    document.querySelectorAll("[data-mv-role]").forEach(btn => {
-      btn.onclick = e => {
-        e.stopPropagation();
-        const i = Number(btn.dataset.mvRole), ni = i + Number(btn.dataset.dir);
-        if (ni < 0 || ni >= siteData.roles.length) return;
-        [siteData.roles[i], siteData.roles[ni]] = [siteData.roles[ni], siteData.roles[i]];
-        if (activeRoleIdx === i) activeRoleIdx = ni;
-        else if (activeRoleIdx === ni) activeRoleIdx = i;
-        setDirty(true); keepScrollAndRender();
-      };
-    });
-    document.querySelectorAll("[data-del-role]").forEach(btn => {
-      btn.onclick = e => {
-        e.stopPropagation();
-        if (!confirm("Delete this career role?")) return;
-        const delIdx = Number(btn.dataset.delRole);
-        siteData.roles.splice(delIdx, 1);
-        if (activeRoleIdx >= siteData.roles.length) activeRoleIdx = Math.max(0, siteData.roles.length - 1);
-        setDirty(true); keepScrollAndRender();
-      };
-    });
-    document.getElementById("exp-add-role").onclick = () => {
-      siteData.roles.unshift({ id: "r" + Date.now(), title: "New Position", company: "Company Name", country: "New Zealand", project: "", snapshotNote: "", dates: "2026 – Present", pills: [], summary: "", bullets: [], media: [] });
-      activeRoleIdx = 0; setDirty(true); renderCMSExperience(body);
-    };
-
-    if (!r) return;
-    bindInput(document.getElementById("r-title"), v => r.title = v);
-    bindInput(document.getElementById("r-dates"), v => r.dates = v);
-    bindInput(document.getElementById("r-comp"), v => r.company = v);
-    bindInput(document.getElementById("r-ctry"), v => r.country = v);
-    bindInput(document.getElementById("r-proj"), v => r.project = v);
-    bindInput(document.getElementById("r-snote"), v => {
-      r.snapshotNote = v;
-      const snapNoteInput = body.querySelector(`[data-rr-f="note"][data-rr-i="${activeRoleIdx}"]`);
-      if (snapNoteInput) {
-        snapNoteInput.value = v;
-        snapNoteInput.classList.toggle("is-override", !!v);
-      }
-    });
-    bindInput(document.getElementById("r-pills"), v => r.pills = v.split(",").map(x => x.trim()).filter(Boolean));
-    bindInput(document.getElementById("r-sum"), v => r.summary = v);
-    bindInput(document.getElementById("r-bul"), v => r.bullets = v.split("\n").map(x => x.trim()).filter(Boolean));
-
-    document.querySelectorAll("[data-m-cap]").forEach(el => bindInput(el, v => r.media[el.dataset.mCap].caption = v));
-    document.querySelectorAll("[data-m-src]").forEach(el => bindInput(el, v => r.media[el.dataset.mSrc].src = v));
-    document.querySelectorAll("[data-m-mv]").forEach(btn => {
-      btn.onclick = () => {
-        const i = Number(btn.dataset.mMv), ni = i + Number(btn.dataset.mDir);
-        if (ni < 0 || ni >= r.media.length) return;
-        [r.media[i], r.media[ni]] = [r.media[ni], r.media[i]];
-        setDirty(true); renderCMSExperience(body);
-      };
-    });
-    document.querySelectorAll("[data-m-edit]").forEach(btn => {
-      btn.onclick = () => {
-        const i = Number(btn.dataset.mEdit);
-        openPhotoEditor(r.media[i].src, url => { r.media[i].src = url; saveDraft(true); renderCMSExperience(body); });
-      };
-    });
-    document.querySelectorAll("[data-m-del]").forEach(btn => {
-      btn.onclick = () => { r.media.splice(Number(btn.dataset.mDel), 1); setDirty(true); renderCMSExperience(body); };
-    });
-
-    document.getElementById("r-up-photo").onchange = async e => {
-      for (const f of e.target.files) {
-        const dataUrl = await compressImage(f, 1200, 0.80);
-        r.media.push({ id: "m-" + Date.now() + Math.random(), type: "photo", src: dataUrl, poster: "", caption: f.name.replace(/\.[^.]+$/, ""), alt: f.name, filename: "" });
-      }
-      saveDraft(true); renderCMSExperience(body);
-    };
-    document.getElementById("r-up-video").onchange = async e => {
-      const f = e.target.files[0]; if (!f) return;
-      const key = "vid-" + Date.now();
-      const ok = await idbPut(key, f);
-      if (!ok) { toast("Could not stage video locally in browser", "err"); return; }
-      r.media.push({ id: "m-" + Date.now(), type: "video", src: "idb://" + key, poster: "", caption: f.name.replace(/\.[^.]+$/, ""), alt: f.name, filename: slugFileName(f.name, "mp4") });
-      saveDraft(true); renderCMSExperience(body);
-    };
-    document.getElementById("r-add-purl").onclick = () => {
-      r.media.push({ id: "m-" + Date.now(), type: "photo", src: "", poster: "", caption: "New project photo", alt: "Project photo", filename: "" });
-      setDirty(true); renderCMSExperience(body);
-    };
-    document.getElementById("r-add-vurl").onclick = () => {
-      r.media.push({ id: "m-" + Date.now(), type: "video", src: "", poster: "", caption: "Project highlight video", alt: "Project video", filename: "" });
-      setDirty(true); renderCMSExperience(body);
-    };
-  }
-
-  function renderCMSQualifications(body) {
-    const q = siteData.qualifications;
-    const certs = siteData.certificates || [];
-    const cats = ["Registrations", "Academic", "Technical", "Safety & Site", "NZ Readiness"];
-    const sec = ensureTypography().sections;
-
-    body.innerHTML = `
-      <div class="cms-card">
-        <div class="cms-field"><label>Heading</label><input id="q-h" value="${esc(q.heading)}"></div>
-        <div class="cms-field">
-          <div class="field-label-row"><label>Lead</label>${buildAlignBarHTML("sec-qualIntro", sec.qualIntro, { allowAuto: true })}</div>
-          <textarea id="q-lead">${esc(q.lead)}</textarea>
-        </div>
-        <div class="cms-field" style="margin:0">
-          <div class="field-label-row"><label>Qualification Groups Alignment</label>${buildAlignBarHTML("sec-qualLists", sec.qualLists, { allowAuto: true })}</div>
-        </div>
-      </div>
-      ${q.groups.map((g, i) => `
-        <div class="cms-card">
-          <div class="cms-field"><label>Group ${i + 1} Title</label><input data-qt="${i}" value="${esc(g.title)}"></div>
-          <div class="cms-field"><label>Items (one per line)</label><textarea data-qi="${i}" style="min-height:105px">${esc(g.items.join("\n"))}</textarea></div>
-        </div>
-      `).join("")}
-      <div class="cms-card">
-        <div class="cms-field"><label>NZBC Title</label><input id="q-nt" value="${esc(q.nzbcTitle)}"></div>
-        <div class="cms-field">
-          <div class="field-label-row"><label>NZBC Text</label>${buildAlignBarHTML("sec-qualNzbc", sec.qualNzbc, { allowAuto: true })}</div>
-          <textarea id="q-nx">${esc(q.nzbcText)}</textarea>
-        </div>
-        <div class="cms-field"><label>Experience Pills (comma separated)</label><input id="q-tags" value="${esc(q.tags.join(", "))}"></div>
-      </div>
-
-      <div class="cms-card">
-        <div class="cms-card-head">
-          <div>
-            <h4 style="margin:0;color:var(--teal-dark)">Certificate Gallery Manager (${certs.length} certificates)</h4>
-            <div class="small muted">Upload scans (auto-compressed) or click Edit to crop, straighten, brighten &amp; enhance document scans.</div>
-          </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-            <select id="cert-layout-sel" style="padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:.82rem">
-              <option value="grid3" ${siteData.settings.certLayout === "grid3" ? "selected" : ""}>3-Column Grid</option>
-              <option value="grid2" ${siteData.settings.certLayout === "grid2" ? "selected" : ""}>2-Column Grid</option>
-              <option value="compact" ${siteData.settings.certLayout === "compact" ? "selected" : ""}>Compact Gallery</option>
-            </select>
-            <label class="cms-btn primary" style="cursor:pointer">+ Bulk Upload Certs<input type="file" accept="image/*" multiple hidden id="cert-bulk-up"></label>
-            <button type="button" class="cms-btn primary" id="cert-add-btn">+ Add Certificate</button>
-          </div>
-        </div>
-        <div class="cms-media-grid">
-          ${certs.map((c, i) => `
-            <div class="cms-media-card">
-              <div class="cms-media-thumb" style="aspect-ratio:1.41/1;background:#f4fbf9">
-                <span class="cms-badge ${c.visible !== false ? "" : "hidden-slot"}">${c.visible !== false ? `#${i + 1} Shown` : "Hidden"}</span>
-                ${c.src ? `<img src="${esc(safeUrl(c.src))}" style="object-fit:contain" alt="">` : `<span style="opacity:.6">No Scan Uploaded</span>`}
-              </div>
-              <div class="cms-field" style="margin:0"><label>Title</label><input data-ct-t="${i}" value="${esc(c.title)}"></div>
-              <div class="cms-row" style="gap:6px">
-                <div class="cms-field" style="margin:0"><label>Issuer</label><input data-ct-is="${i}" value="${esc(c.issuer || "")}"></div>
-                <div class="cms-field" style="margin:0"><label>Category</label>
-                  <select data-ct-cat="${i}">${cats.map(cat => `<option ${c.category === cat ? "selected" : ""}>${esc(cat)}</option>`).join("")}</select>
-                </div>
-              </div>
-              <div class="cms-row" style="gap:6px">
-                <div class="cms-field" style="margin:0"><label>Reg / ID</label><input data-ct-id="${i}" value="${esc(c.credId || "")}"></div>
-                <div class="cms-field" style="margin:0"><label>Year</label><input data-ct-yr="${i}" value="${esc(c.year || "")}"></div>
-              </div>
-              <div class="cms-field" style="margin:0"><label>Verify URL / Image Path</label><input data-ct-url="${i}" value="${esc(c.verifyUrl || "")}" placeholder="Optional verify link"></div>
-              <div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:space-between">
-                <div style="display:flex;gap:4px;flex-wrap:wrap">
-                  <label class="cms-btn" style="cursor:pointer;padding:5px 8px">Upload<input type="file" accept="image/*" hidden data-ct-up="${i}"></label>
-                  ${c.src ? `<button type="button" class="cms-btn primary" style="padding:5px 8px" data-ct-ed="${i}">Edit</button>` : ""}
-                  <button type="button" class="cms-btn" style="padding:5px 8px" data-ct-vis="${i}">${c.visible !== false ? "Hide" : "Show"}</button>
-                </div>
-                <div style="display:flex;gap:4px">
-                  <button type="button" class="cms-btn" style="padding:5px 7px" data-ct-mv="${i}" data-dir="-1">&uarr;</button>
-                  <button type="button" class="cms-btn" style="padding:5px 7px" data-ct-mv="${i}" data-dir="1">&darr;</button>
-                  <button type="button" class="cms-btn danger" style="padding:5px 7px" data-ct-del="${i}">&times;</button>
-                </div>
-              </div>
-            </div>
-          `).join("")}
-        </div>
-      </div>
-    `;
-
-    bindInput(document.getElementById("q-h"), v => q.heading = v);
-    bindInput(document.getElementById("q-lead"), v => q.lead = v);
-    bindInput(document.getElementById("q-nt"), v => q.nzbcTitle = v);
-    bindInput(document.getElementById("q-nx"), v => q.nzbcText = v);
-    bindInput(document.getElementById("q-tags"), v => q.tags = v.split(",").map(x => x.trim()).filter(Boolean));
-    document.querySelectorAll("[data-qt]").forEach(el => bindInput(el, v => q.groups[el.dataset.qt].title = v));
-    document.querySelectorAll("[data-qi]").forEach(el => bindInput(el, v => q.groups[el.dataset.qi].items = v.split("\n").map(x => x.trim()).filter(Boolean)));
-    bindAlignBars(body, (key, val) => {
-      if (key.startsWith("sec-")) {
-        ensureTypography().sections[key.slice(4)] = val;
-        setDirty(true); renderQualifications();
-      }
-    });
-
-    document.getElementById("cert-layout-sel").onchange = e => { siteData.settings.certLayout = e.target.value; setDirty(true); };
-    document.getElementById("cert-add-btn").onclick = () => {
-      siteData.certificates.push({ id: "c-" + Date.now(), title: "New Certificate", issuer: "", category: "Technical", credId: "", year: "", src: "", verifyUrl: "", note: "", visible: true });
-      setDirty(true); renderCMSQualifications(body);
-    };
-    document.getElementById("cert-bulk-up").onchange = async e => {
-      for (const f of e.target.files) {
-        const dataUrl = await compressImage(f, 1200, 0.82);
-        siteData.certificates.push({ id: "c-" + Date.now() + Math.random(), title: f.name.replace(/\.[^.]+$/, ""), issuer: "", category: "Technical", credId: "", year: "", src: dataUrl, verifyUrl: "", note: "", visible: true });
-      }
-      saveDraft(true); renderCMSQualifications(body);
-    };
-    document.querySelectorAll("[data-ct-t]").forEach(el => bindInput(el, v => certs[el.dataset.ctT].title = v));
-    document.querySelectorAll("[data-ct-is]").forEach(el => bindInput(el, v => certs[el.dataset.ctIs].issuer = v));
-    document.querySelectorAll("[data-ct-cat]").forEach(el => { el.onchange = () => { certs[el.dataset.ctCat].category = el.value; setDirty(true); }; });
-    document.querySelectorAll("[data-ct-id]").forEach(el => bindInput(el, v => certs[el.dataset.ctId].credId = v));
-    document.querySelectorAll("[data-ct-yr]").forEach(el => bindInput(el, v => certs[el.dataset.ctYr].year = v));
-    document.querySelectorAll("[data-ct-url]").forEach(el => bindInput(el, v => certs[el.dataset.ctUrl].verifyUrl = v));
-    document.querySelectorAll("[data-ct-up]").forEach(el => {
-      el.onchange = async e => {
-        const f = e.target.files[0]; if (!f) return;
-        certs[el.dataset.ctUp].src = await compressImage(f, 1200, 0.82);
-        saveDraft(true); renderCMSQualifications(body);
-      };
-    });
-    document.querySelectorAll("[data-ct-ed]").forEach(btn => {
-      btn.onclick = () => {
-        const i = Number(btn.dataset.ctEd);
-        openPhotoEditor(certs[i].src, url => { certs[i].src = url; saveDraft(true); renderCMSQualifications(body); });
-      };
-    });
-    document.querySelectorAll("[data-ct-vis]").forEach(btn => {
-      btn.onclick = () => { const c = certs[btn.dataset.ctVis]; c.visible = c.visible === false ? true : false; setDirty(true); renderCMSQualifications(body); };
-    });
-    document.querySelectorAll("[data-ct-mv]").forEach(btn => {
-      btn.onclick = () => {
-        const i = Number(btn.dataset.ctMv), ni = i + Number(btn.dataset.dir);
-        if (ni < 0 || ni >= certs.length) return;
-        [certs[i], certs[ni]] = [certs[ni], certs[i]];
-        setDirty(true); renderCMSQualifications(body);
-      };
-    });
-    document.querySelectorAll("[data-ct-del]").forEach(btn => {
-      btn.onclick = () => { certs.splice(Number(btn.dataset.ctDel), 1); setDirty(true); renderCMSQualifications(body); };
-    });
-  }
-
-  function renderCMSContact(body) {
-    const c = siteData.contact;
-    const s = siteData.settings;
-    const sec = ensureTypography().sections;
-    body.innerHTML = `
-      <div class="cms-card">
-        <div class="cms-field"><label>Heading</label><input id="c-h" value="${esc(c.heading)}"></div>
-        <div class="cms-field">
-          <div class="field-label-row"><label>Lead</label>${buildAlignBarHTML("sec-contactIntro", sec.contactIntro, { allowAuto: true })}</div>
-          <textarea id="c-lead">${esc(c.lead)}</textarea>
-        </div>
-        <div class="cms-row" style="margin-bottom:8px">
-          <div class="field-label-row"><label>Highlight Card Align</label>${buildAlignBarHTML("sec-contactCard", sec.contactCard, { allowAuto: true })}</div>
-          <div class="field-label-row"><label>Details Card Align</label>${buildAlignBarHTML("sec-contactDetails", sec.contactDetails, { allowAuto: true })}</div>
-        </div>
-        <div class="cms-row">
-          <div class="cms-field"><label>Location</label><input id="c-loc" value="${esc(c.cardLocation)}"></div>
-          <div class="cms-field"><label>Availability</label><input id="c-avail" value="${esc(c.availability || "")}"></div>
-        </div>
-        <div class="cms-row-3">
-          <div class="cms-field"><label>Email (shown if filled)</label><input id="c-em" value="${esc(c.email || "")}"></div>
-          <div class="cms-field"><label>Phone (shown if filled)</label><input id="c-ph" value="${esc(c.phone || "")}"></div>
-          <div class="cms-field"><label>LinkedIn URL</label><input id="c-li" value="${esc(c.linkedin || "")}"></div>
-        </div>
-        <div class="cms-field"><label>Footer Copyright Text</label><input id="c-foot" value="${esc(s.footerLeft)}"></div>
-      </div>
-      <div class="cms-card">
-        <div class="cms-card-head">
-          <h4 style="margin:0;color:var(--teal-dark)">Voluntary Visitor Contact Form</h4>
-          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:.82rem;font-weight:700">
-            <input type="checkbox" id="c-form-on" style="width:auto" ${s.showContactForm !== false ? "checked" : ""}> Show on Contact page
-          </label>
-        </div>
-        <div class="cms-field">
-          <label>Optional Formspree / Web3Forms Endpoint URL (so live visitor messages email you automatically)</label>
-          <input id="c-form-ep" value="${esc(s.formEndpoint || "")}" placeholder="https://formspree.io/f/yourcode">
-        </div>
-        <div class="cms-note">Without an external endpoint, messages save in your local browser's <strong>Visitors &amp; Notifications</strong> inbox for testing and offer visitors an "Open in Email App" link if your email is filled above.</div>
-      </div>
-    `;
-    bindInput(document.getElementById("c-h"), v => c.heading = v);
-    bindInput(document.getElementById("c-lead"), v => c.lead = v);
-    bindInput(document.getElementById("c-loc"), v => c.cardLocation = v);
-    bindInput(document.getElementById("c-avail"), v => c.availability = v);
-    bindInput(document.getElementById("c-em"), v => c.email = v);
-    bindInput(document.getElementById("c-ph"), v => c.phone = v);
-    bindInput(document.getElementById("c-li"), v => c.linkedin = v);
-    bindInput(document.getElementById("c-foot"), v => s.footerLeft = v);
-    bindInput(document.getElementById("c-form-ep"), v => s.formEndpoint = v);
-    document.getElementById("c-form-on").onchange = e => { s.showContactForm = e.target.checked; setDirty(true); };
-    bindAlignBars(body, (key, val) => {
-      if (key.startsWith("sec-")) {
-        ensureTypography().sections[key.slice(4)] = val;
-        setDirty(true); renderContact();
-      }
-    });
-  }
-
-  function renderCMSTypography(body) {
-    const t = ensureTypography();
-    const sec = t.sections;
-    const sectionItems = [
-      ["homeHero", "Home — Hero Heading & Intro", "heading"],
-      ["homeLead", "Home — Hero Lead Sentence", "body"],
-      ["homeBody", "Home — Hero Body Paragraph", "body"],
-      ["homeContribs", "Home — Where I Can Contribute Cards", "body"],
-      ["aboutIntro", "About Me — Page Heading & Lead", "heading"],
-      ["aboutBio", "About Me — Bio Paragraphs (Default)", "body"],
-      ["aboutApproach", "About Me — My Approach Card", "body"],
-      ["aboutCommunity", "About Me — Community List", "list"],
-      ["expIntro", "Experience — Page Heading", "heading"],
-      ["expSummary", "Experience — Role Summaries (Default)", "body"],
-      ["expBullets", "Experience — Role Bullets (Default)", "list"],
-      ["qualIntro", "Qualifications — Page Heading & Lead", "heading"],
-      ["qualLists", "Qualifications — Group Lists", "list"],
-      ["qualNzbc", "Qualifications — NZBC & Standards Text", "body"],
-      ["qualCta", "Qualifications — Bottom CTA Box", "body"],
-      ["contactIntro", "Contact — Page Heading & Lead", "heading"],
-      ["contactCard", "Contact — Highlight Box", "body"],
-      ["contactDetails", "Contact — Details Card", "body"]
-    ];
-
-    body.innerHTML = `
-      <div class="cms-card">
-        <div class="cms-card-head">
-          <h4 style="margin:0;color:var(--teal-dark)">Global Text &amp; Paragraph Defaults</h4>
-          <button type="button" class="cms-btn" id="ty-reset">Reset Formatting Defaults</button>
-        </div>
-        <div class="cms-row-3">
-          <div class="cms-field">
-            <label>Base Font Size: <strong id="ty-fs-lbl">${Number(t.fontSize) || 16}px</strong></label>
-            <input type="range" id="ty-fs" min="14" max="20" step="1" value="${Number(t.fontSize) || 16}" style="accent-color:var(--teal)">
-          </div>
-          <div class="cms-field">
-            <label>Line Height: <strong id="ty-lh-lbl">${Number(t.lineHeight) || 1.65}</strong></label>
-            <input type="range" id="ty-lh" min="1.2" max="2.2" step="0.05" value="${Number(t.lineHeight) || 1.65}" style="accent-color:var(--teal)">
-          </div>
-          <div class="cms-field">
-            <label>Paragraph Spacing: <strong id="ty-pg-lbl">${Number(t.paraGap) || 1.0}em</strong></label>
-            <input type="range" id="ty-pg" min="0.4" max="2.0" step="0.1" value="${Number(t.paraGap) || 1.0}" style="accent-color:var(--teal)">
-          </div>
-        </div>
-        <div class="cms-row-3" style="margin-top:6px">
-          <div class="cms-field">
-            <label>Default Paragraphs Alignment</label>
-            ${buildAlignBarHTML("glob-bodyAlign", t.bodyAlign || "left", { allowAuto: false, labeled: true })}
-          </div>
-          <div class="cms-field">
-            <label>Default Headings Alignment</label>
-            ${buildAlignBarHTML("glob-headingAlign", t.headingAlign || "left", { allowAuto: false, labeled: true })}
-          </div>
-          <div class="cms-field">
-            <label>Default Bullet Lists Alignment</label>
-            ${buildAlignBarHTML("glob-listAlign", t.listAlign || "left", { allowAuto: false, labeled: true })}
-          </div>
-        </div>
-        <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:.84rem;font-weight:700;color:var(--teal-dark)">
-          <input type="checkbox" id="ty-hyph" style="width:auto" ${t.autoHyphens !== false ? "checked" : ""}>
-          Auto-hyphenate long words on justified paragraphs (prevents wide gaps on mobile screens)
-        </label>
-
-        <div class="typo-preview" id="ty-preview">
-          <h4 class="${alignClass(t.headingAlign || "left")}" id="ty-prev-h">Live Heading Preview</h4>
-          <p class="${alignClass(t.bodyAlign || "left")}" id="ty-prev-p1">Civil and construction engineer with 10+ years’ experience supervising major rail infrastructure, commercial office towers, and residential developments across Singapore, Myanmar, and New Zealand.</p>
-          <p class="${alignClass(t.bodyAlign || "left")}" id="ty-prev-p2">Adjust alignment, font size, line height, and paragraph spacing above to preview readability before clicking Save Changes or Export HTML.</p>
-          <ul class="${alignClass(t.listAlign || "left")}" id="ty-prev-ul">
-            <li>Left-aligned text is easiest to scan quickly.</li>
-            <li>Justified paragraphs create crisp newspaper-style edges.</li>
-            <li>Centered headings suit highlight banners and intro blocks.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="cms-card">
-        <h4 style="margin:0 0 6px;color:var(--teal-dark)">Section-by-Section Alignment Overrides</h4>
-        <p class="small muted" style="margin-top:0">Leave any section on <strong>Auto</strong> to inherit the Global defaults above. You can also set alignment directly on individual About paragraphs and Experience roles inside their own tabs.</p>
-        <div class="cms-table-wrap">
-          <table class="cms-table">
-            <thead><tr><th>Page Section</th><th>Inherits From</th><th style="text-align:right">Alignment</th></tr></thead>
-            <tbody>
-              ${sectionItems.map(([key, label, defType]) => `
-                <tr>
-                  <td><strong>${esc(label)}</strong></td>
-                  <td class="muted" style="text-transform:capitalize">${defType} default</td>
-                  <td style="text-align:right">${buildAlignBarHTML("sec-" + key, sec[key] || "", { allowAuto: true })}</td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
-        </div>
-      </div>
-    `;
-
-    const refreshPreview = () => {
-      applyTypographyCSS(document.documentElement, siteData, true);
-      document.getElementById("ty-prev-h").className = alignClass(t.headingAlign || "left");
-      document.getElementById("ty-prev-p1").className = alignClass(t.bodyAlign || "left");
-      document.getElementById("ty-prev-p2").className = alignClass(t.bodyAlign || "left");
-      document.getElementById("ty-prev-ul").className = alignClass(t.listAlign || "left");
-      renderAll();
-    };
-
-    document.getElementById("ty-fs").oninput = e => {
-      t.fontSize = Number(e.target.value);
-      document.getElementById("ty-fs-lbl").textContent = t.fontSize + "px";
-      setDirty(true); refreshPreview();
-    };
-    document.getElementById("ty-lh").oninput = e => {
-      t.lineHeight = Number(e.target.value);
-      document.getElementById("ty-lh-lbl").textContent = String(t.lineHeight);
-      setDirty(true); refreshPreview();
-    };
-    document.getElementById("ty-pg").oninput = e => {
-      t.paraGap = Number(e.target.value);
-      document.getElementById("ty-pg-lbl").textContent = t.paraGap + "em";
-      setDirty(true); refreshPreview();
-    };
-    document.getElementById("ty-hyph").onchange = e => {
-      t.autoHyphens = e.target.checked;
-      setDirty(true); refreshPreview();
-    };
-    bindAlignBars(body, (key, val) => {
-      if (key.startsWith("glob-")) {
-        t[key.slice(5)] = val || "left";
-      } else if (key.startsWith("sec-")) {
-        t.sections[key.slice(4)] = val;
-      }
-      setDirty(true); refreshPreview();
-    });
-    document.getElementById("ty-reset").onclick = () => {
-      siteData.typography = JSON.parse(JSON.stringify(DEFAULT_TYPOGRAPHY));
-      if (Array.isArray(siteData.about.paragraphAligns)) siteData.about.paragraphAligns = [];
-      (siteData.roles || []).forEach(role => { delete role.summaryAlign; delete role.bulletsAlign; });
-      setDirty(true);
-      renderAll();
-      renderCMSTypography(body);
-      toast("Text formatting reset to defaults", "ok");
-    };
-  }
-
-  function renderCMSVisitors(body) {
-    const vLog = loadVisitorLog();
-    const inqs = loadInquiries();
-    const nLog = loadNotifyLog();
-    const n = siteData.notifications || (siteData.notifications = { enabled: false, recipientEmail: "wphyoaung83@gmail.com", provider: "formsubmit", oncePerSession: true, cooldown: "session", ignoreAdminPreview: true, notifyOnInquiry: true });
-    const extCfg = (() => { try { return JSON.parse(localStorage.getItem(ADMIN_EXT_KEY) || "{}"); } catch { return {}; } })();
-    const todayStr = new Date().toISOString().slice(0, 10);
-    const todayCount = vLog.sessions.filter(x => (x.ts || "").slice(0, 10) === todayStr).length;
-    const isOn = !!n.enabled;
-
-    body.innerHTML = `
-      <div class="cms-card">
-        <div class="toggle-row">
-          <div>
-            <h4 style="margin:0;color:var(--teal-dark)">Visitor Email Notifications (<code>${esc(n.recipientEmail || "wphyoaung83@gmail.com")}</code>)</h4>
-            <div class="small muted">Switch automatic email alerts ON or OFF anytime — then click <strong>Export HTML</strong> or <strong>Publish to GitHub</strong> to make the switch live.</div>
-          </div>
-          <label class="switch-wrap">
-            <span class="status-badge ${isOn ? "on" : "off"}" id="nt-badge">${isOn ? "ON" : "OFF"}</span>
-            <input type="checkbox" class="switch-input" id="nt-enabled" ${isOn ? "checked" : ""}>
-            <span class="switch-track"></span>
-          </label>
-        </div>
-
-        <div class="cms-note" style="margin-bottom:12px">
-          <strong>Important:</strong> Pure GitHub Pages static sites cannot email directly without a free email relay service. <strong>FormSubmit.co</strong> works immediately with zero account setup — click <strong>Send Test Notification</strong> below, then click the one-time activation link sent to <code>wphyoaung83@gmail.com</code>. No visitor names, emails, or personal identities are ever sent on anonymous page visits — only timestamp, page, referrer, and device type.
-        </div>
-
-        <div class="cms-row-3">
-          <div class="cms-field"><label>Recipient Email</label><input id="nt-email" value="${esc(n.recipientEmail || "wphyoaung83@gmail.com")}"></div>
-          <div class="cms-field">
-            <label>Relay Provider</label>
-            <select id="nt-provider">
-              <option value="formsubmit" ${n.provider === "formsubmit" ? "selected" : ""}>FormSubmit.co (No signup)</option>
-              <option value="web3forms" ${n.provider === "web3forms" ? "selected" : ""}>Web3Forms (Access Key)</option>
-              <option value="formspree" ${n.provider === "formspree" ? "selected" : ""}>Formspree / Webhook URL</option>
-              <option value="emailjs" ${n.provider === "emailjs" ? "selected" : ""}>EmailJS API</option>
-            </select>
-          </div>
-          <div class="cms-field">
-            <label>Visit Cooldown (anti-spam)</label>
-            <select id="nt-cooldown">
-              <option value="session" ${n.cooldown === "session" ? "selected" : ""}>Once per session</option>
-              <option value="30m" ${n.cooldown === "30m" ? "selected" : ""}>30 minutes</option>
-              <option value="1h" ${n.cooldown === "1h" ? "selected" : ""}>1 hour</option>
-              <option value="24h" ${n.cooldown === "24h" ? "selected" : ""}>24 hours</option>
-            </select>
-          </div>
-        </div>
-
-        <div id="nt-prov-fields"></div>
-
-        <div style="display:flex;gap:16px;flex-wrap:wrap;margin:8px 0 12px;font-size:.82rem;font-weight:700;color:var(--teal-dark)">
-          <label style="display:flex;align-items:center;gap:6px;cursor:pointer"><input type="checkbox" id="nt-sess" style="width:auto" ${n.oncePerSession !== false ? "checked" : ""}> Only once per browser session</label>
-          <label style="display:flex;align-items:center;gap:6px;cursor:pointer"><input type="checkbox" id="nt-ign" style="width:auto" ${n.ignoreAdminPreview !== false ? "checked" : ""}> Ignore my own local/admin previews</label>
-          <label style="display:flex;align-items:center;gap:6px;cursor:pointer"><input type="checkbox" id="nt-inq" style="width:auto" ${n.notifyOnInquiry !== false ? "checked" : ""}> Also email when Contact Form submitted</label>
-        </div>
-
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-          <button type="button" class="cms-btn primary" id="nt-test-btn">Send Test Notification</button>
-          <button type="button" class="cms-btn" id="nt-save-btn">Save Notification Settings</button>
-          <span id="nt-test-status" class="small muted"></span>
-        </div>
-
-        ${nLog.length ? `
-        <div class="cms-table-wrap" style="margin-top:14px">
-          <table class="cms-table">
-            <thead><tr><th>Time</th><th>Trigger</th><th>Page</th><th>Result</th></tr></thead>
-            <tbody>
-              ${nLog.slice(0, 8).map(l => `<tr><td>${esc(l.ts.replace("T", " ").slice(0, 19))}</td><td>${esc(l.trigger)}</td><td>${esc(l.page)}</td><td>${esc(l.status)}</td></tr>`).join("")}
-            </tbody>
-          </table>
-        </div>` : ""}
-      </div>
-
-      <div class="cms-kpi-grid">
-        <div class="cms-kpi"><strong>${vLog.totalVisits || 0}</strong><span>Local Visits</span></div>
-        <div class="cms-kpi"><strong>${todayCount}</strong><span>Visits Today</span></div>
-        <div class="cms-kpi"><strong>${inqs.length}</strong><span>Saved Inquiries</span></div>
-        <div class="cms-kpi"><strong>${(siteData.certificates || []).filter(c => c.src).length}</strong><span>Uploaded Cert Scans</span></div>
-      </div>
-
-      <div class="cms-card">
-        <div class="cms-card-head">
-          <h4 style="margin:0;color:var(--teal-dark)">Submitted Contact Inquiries (Private Admin Inbox)</h4>
-          <div style="display:flex;gap:6px">
-            <button type="button" class="cms-btn" id="inq-csv-btn">Export CSV</button>
-            <button type="button" class="cms-btn danger" id="inq-clr-btn">Clear Inbox</button>
-          </div>
-        </div>
-        ${inqs.length ? `
-        <div class="cms-table-wrap">
-          <table class="cms-table">
-            <thead><tr><th>Date</th><th>Name</th><th>Title / Company</th><th>Email / Phone</th><th>Location</th><th>Message</th></tr></thead>
-            <tbody>
-              ${inqs.map(x => `
-                <tr>
-                  <td>${esc((x.ts || "").slice(0, 10))}</td>
-                  <td><strong>${esc(x.name)}</strong></td>
-                  <td>${esc(x.jobTitle)}${x.company ? `<br><span class="muted">${esc(x.company)}</span>` : ""}</td>
-                  <td>${esc(x.email)}${x.phone ? `<br>${esc(x.phone)}` : ""}</td>
-                  <td>${esc(x.location)}</td>
-                  <td style="max-width:240px">${esc(x.message)}</td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
-        </div>` : `<p class="muted small" style="margin:0">No inquiries yet. Note: visitors on GitHub Pages send messages to your connected FormSubmit / Web3Forms / Formspree inbox.</p>`}
-      </div>
-
-      <div class="cms-card">
-        <div class="cms-card-head">
-          <h4 style="margin:0;color:var(--teal-dark)">Anonymous Local Visit Log</h4>
-          <button type="button" class="cms-btn danger" id="vis-clr-btn">Clear Log</button>
-        </div>
-        <div class="cms-table-wrap">
-          <table class="cms-table">
-            <thead><tr><th>Date &amp; Time</th><th>Device</th><th>Referrer</th><th>Pages Viewed</th></tr></thead>
-            <tbody>
-              ${vLog.sessions.map(s => `
-                <tr>
-                  <td>${esc((s.ts || "").replace("T", " ").slice(0, 16))}</td>
-                  <td>${esc(s.device)}</td>
-                  <td>${esc(s.ref)}</td>
-                  <td>${esc((s.pages || []).join(", "))}</td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="cms-card">
-        <h4 style="margin:0 0 8px;color:var(--teal-dark)">All-Visitor Analytics &amp; Form Inbox Links (Private Bookmarks)</h4>
-        <div class="cms-row">
-          <div class="cms-field"><label>Analytics Dashboard URL (Plausible / GoatCounter / Cloudflare)</label><input id="ext-ana" value="${esc(extCfg.analyticsUrl || "")}" placeholder="https://dash.cloudflare.com"></div>
-          <div class="cms-field"><label>Form Inbox URL (Formspree / Web3Forms)</label><input id="ext-inb" value="${esc(extCfg.inboxUrl || "")}" placeholder="https://formspree.io/forms"></div>
-        </div>
-        <button type="button" class="cms-btn" id="ext-save-btn">Save Links</button>
-      </div>
-    `;
-
-    function renderProvFields() {
-      const wrap = document.getElementById("nt-prov-fields");
-      const p = n.provider || "formsubmit";
-      if (p === "formsubmit") {
-        wrap.innerHTML = `<div class="cms-field"><label>FormSubmit Target Email or Random Hash Alias (optional)</label><input id="nt-fs-t" value="${esc(n.formsubmitTarget || n.recipientEmail || "wphyoaung83@gmail.com")}" placeholder="wphyoaung83@gmail.com"></div>`;
-        bindInput(document.getElementById("nt-fs-t"), v => n.formsubmitTarget = v);
-      } else if (p === "web3forms") {
-        wrap.innerHTML = `<div class="cms-field"><label>Web3Forms Access Key</label><input id="nt-w3-k" value="${esc(n.web3formsKey || "")}" placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"></div>`;
-        bindInput(document.getElementById("nt-w3-k"), v => n.web3formsKey = v);
-      } else if (p === "formspree") {
-        wrap.innerHTML = `<div class="cms-field"><label>Formspree / Custom Webhook POST Endpoint</label><input id="nt-ep" value="${esc(n.endpoint || "")}" placeholder="https://formspree.io/f/yourcode"></div>`;
-        bindInput(document.getElementById("nt-ep"), v => n.endpoint = v);
-      } else {
-        wrap.innerHTML = `<div class="cms-row-3">
-          <div class="cms-field"><label>EmailJS Service ID</label><input id="nt-ejs-s" value="${esc(n.emailjsServiceId || "")}"></div>
-          <div class="cms-field"><label>EmailJS Template ID</label><input id="nt-ejs-t" value="${esc(n.emailjsTemplateId || "")}"></div>
-          <div class="cms-field"><label>EmailJS Public Key</label><input id="nt-ejs-p" value="${esc(n.emailjsPublicKey || "")}"></div>
-        </div>`;
-        bindInput(document.getElementById("nt-ejs-s"), v => n.emailjsServiceId = v);
-        bindInput(document.getElementById("nt-ejs-t"), v => n.emailjsTemplateId = v);
-        bindInput(document.getElementById("nt-ejs-p"), v => n.emailjsPublicKey = v);
-      }
-    }
-    renderProvFields();
-
-    document.getElementById("nt-enabled").onchange = e => {
-      n.enabled = e.target.checked;
-      const badge = document.getElementById("nt-badge");
-      badge.textContent = n.enabled ? "ON" : "OFF";
-      badge.className = "status-badge " + (n.enabled ? "on" : "off");
-      saveDraft(false);
-      toast(`Visitor email notifications turned ${n.enabled ? "ON" : "OFF"}`, "ok");
-    };
-    bindInput(document.getElementById("nt-email"), v => { n.recipientEmail = v; if (!n.formsubmitTarget || n.formsubmitTarget.includes("@")) n.formsubmitTarget = v; });
-    document.getElementById("nt-provider").onchange = e => { n.provider = e.target.value; setDirty(true); renderProvFields(); };
-    document.getElementById("nt-cooldown").onchange = e => { n.cooldown = e.target.value; setDirty(true); };
-    document.getElementById("nt-sess").onchange = e => { n.oncePerSession = e.target.checked; setDirty(true); };
-    document.getElementById("nt-ign").onchange = e => { n.ignoreAdminPreview = e.target.checked; setDirty(true); };
-    document.getElementById("nt-inq").onchange = e => { n.notifyOnInquiry = e.target.checked; setDirty(true); };
-    document.getElementById("nt-save-btn").onclick = () => { saveDraft(true); renderCMSVisitors(body); };
-    document.getElementById("nt-test-btn").onclick = async () => {
-      const st = document.getElementById("nt-test-status");
-      st.textContent = "Sending test...";
-      const res = await dispatchEmailNotification("Test Notification", {
-        subject: "[Portfolio Test] Visitor Email Notifications Active",
-        page: "admin-test",
-        device: window.innerWidth <= 800 ? "Mobile" : "Desktop",
-        note: "Test alert triggered from Admin CMS."
-      });
-      st.textContent = res.ok ? `Sent (${res.status}) — check ${n.recipientEmail}` : `Failed: ${res.status}`;
-      toast(res.ok ? "Test notification sent" : res.status, res.ok ? "ok" : "err");
-      setTimeout(() => renderCMSVisitors(body), 600);
-    };
-
-    document.getElementById("inq-clr-btn").onclick = () => { if (confirm("Clear all locally saved inquiries?")) { saveInquiries([]); renderCMSVisitors(body); } };
-    document.getElementById("vis-clr-btn").onclick = () => { if (confirm("Clear anonymous visit log?")) { localStorage.removeItem(VISITOR_KEY); renderCMSVisitors(body); } };
-    document.getElementById("inq-csv-btn").onclick = () => {
-      if (!inqs.length) { toast("No inquiries to export", "err"); return; }
-      const headers = ["Date", "Name", "Email", "Job Title", "Company", "Location", "Phone", "Message"];
-      const csvCell = v => `"${String(v || "").replace(/"/g, '""')}"`;
-      const rows = [headers.join(","), ...inqs.map(x => [x.ts, x.name, x.email, x.jobTitle, x.company, x.location, x.phone, x.message].map(csvCell).join(","))];
-      downloadBlob(new Blob([rows.join("\n")], { type: "text/csv" }), "portfolio-inquiries.csv");
-    };
-    document.getElementById("ext-save-btn").onclick = () => {
-      localStorage.setItem(ADMIN_EXT_KEY, JSON.stringify({
-        analyticsUrl: document.getElementById("ext-ana").value.trim(),
-        inboxUrl: document.getElementById("ext-inb").value.trim()
-      }));
-      toast("Private links saved locally", "ok");
-    };
-  }
-
-  function renderCMSPublish(body) {
-    const gh = (() => { try { return JSON.parse(localStorage.getItem(GH_KEY) || "{}"); } catch { return {}; } })();
-    const hasPass = !!localStorage.getItem(PASS_KEY);
-
-    body.innerHTML = `
-      <div class="cms-card">
-        <h4 style="margin:0 0 8px;color:var(--teal-dark)">Quick Local Save &amp; Backup</h4>
-        <div style="display:flex;gap:8px;flex-wrap:wrap">
-          <button type="button" class="cms-btn primary" id="pub-save">Save Draft in Browser</button>
-          <button type="button" class="cms-btn primary" id="pub-export">Download Ready-to-Publish index.html</button>
-          <button type="button" class="cms-btn" id="pub-json">Download Backup (.json)</button>
-          <label class="cms-btn" style="cursor:pointer">Import Backup (.json)<input type="file" accept=".json,application/json" hidden id="pub-import"></label>
-          <button type="button" class="cms-btn danger" id="pub-reset">Reset to Embedded Default</button>
-        </div>
-      </div>
-
-      <div class="cms-card">
-        <h4 style="margin:0 0 8px;color:var(--teal-dark)">One-Click Publish to GitHub Pages</h4>
-        <div class="cms-note">Your GitHub token is saved <strong>only</strong> in this browser's local storage — it is never written inside your exported HTML or pushed to GitHub. Any staged MP4 videos or CV PDF upload automatically into <code>media/</code>.</div>
-        <div class="cms-row">
-          <div class="cms-field"><label>GitHub Username</label><input id="gh-owner" value="${esc(gh.owner || "")}" placeholder="your-username"></div>
-          <div class="cms-field"><label>Repository Name</label><input id="gh-repo" value="${esc(gh.repo || "")}" placeholder="portfolio"></div>
-        </div>
-        <div class="cms-row">
-          <div class="cms-field"><label>Branch</label><input id="gh-branch" value="${esc(gh.branch || "main")}"></div>
-          <div class="cms-field"><label>Target File Path</label><input id="gh-path" value="${esc(gh.path || "index.html")}"></div>
-        </div>
-        <div class="cms-field"><label>GitHub Fine-Grained Token (Contents: Read &amp; Write)</label><input id="gh-tok" type="password" value="${esc(gh.token || "")}" placeholder="github_pat_..."></div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap">
-          <button type="button" class="cms-btn" id="gh-save">Save GitHub Settings</button>
-          <button type="button" class="cms-btn primary" id="gh-pub">Publish Live to GitHub Pages</button>
-        </div>
-        <div class="cms-log" id="gh-log" style="display:none"></div>
-      </div>
-
-      <div class="cms-card">
-        <h4 style="margin:0 0 8px;color:var(--teal-dark)">Optional Local Admin Passcode</h4>
-        <p class="small muted" style="margin-top:0">Prevents accidental clicks when using this site on a shared device. Stored only inside this browser.</p>
-        <div class="cms-row">
-          <div class="cms-field"><input id="new-pass" type="password" placeholder="Enter new passcode"></div>
-          <div style="display:flex;gap:8px;align-items:flex-start">
-            <button type="button" class="cms-btn primary" id="set-pass-btn">${hasPass ? "Update Passcode" : "Enable Passcode"}</button>
-            ${hasPass ? `<button type="button" class="cms-btn danger" id="rm-pass-btn">Remove</button>` : ""}
-          </div>
-        </div>
-      </div>
-    `;
-
-    document.getElementById("pub-save").onclick = () => saveDraft(true);
-    document.getElementById("pub-export").onclick = () => exportStandaloneHTML();
-    document.getElementById("pub-json").onclick = () => downloadBlob(new Blob([JSON.stringify(siteData, null, 2)], { type: "application/json" }), "portfolio-backup.json");
-    document.getElementById("pub-import").onchange = e => {
-      const f = e.target.files[0]; if (!f) return;
-      const r = new FileReader();
-      r.onload = () => {
-        try {
-          const parsed = JSON.parse(r.result);
-          if (!parsed.home || !Array.isArray(parsed.roles)) throw new Error("Invalid backup");
-          siteData = mergeWithDefaults(parsed, loadSeedJSON());
-          saveDraft(true); renderCMSPublish(body);
-        } catch { toast("Invalid backup JSON file", "err"); }
-      };
-      r.readAsText(f);
-    };
-    document.getElementById("pub-reset").onclick = () => {
-      if (!confirm("Discard local browser draft edits and restore the embedded default?")) return;
-      localStorage.removeItem(DRAFT_KEY);
-      siteData = loadSeedJSON();
-      setDirty(false); renderAll();
-      toast("Restored embedded default", "ok");
-    };
-    document.getElementById("gh-save").onclick = () => { saveGhCfg(); toast("GitHub settings saved locally", "ok"); };
-    document.getElementById("gh-pub").onclick = () => publishToGitHub();
-    document.getElementById("set-pass-btn").onclick = () => {
-      const p = document.getElementById("new-pass").value;
-      if (!p) { toast("Enter a passcode first", "err"); return; }
-      localStorage.setItem(PASS_KEY, btoa(p));
-      authUnlocked = true; toast("Local passcode saved", "ok"); renderCMSPublish(body);
-    };
-    const rmP = document.getElementById("rm-pass-btn");
-    if (rmP) rmP.onclick = () => { localStorage.removeItem(PASS_KEY); toast("Passcode removed", "ok"); renderCMSPublish(body); };
-  }
-
-  function saveGhCfg() {
-    const cfg = {
-      owner: document.getElementById("gh-owner").value.trim(),
-      repo: document.getElementById("gh-repo").value.trim(),
-      branch: document.getElementById("gh-branch").value.trim() || "main",
-      path: document.getElementById("gh-path").value.trim() || "index.html",
-      token: document.getElementById("gh-tok").value.trim()
-    };
-    localStorage.setItem(GH_KEY, JSON.stringify(cfg));
-    return cfg;
-  }
-
-  function downloadBlob(blob, filename) {
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = filename;
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1500);
-  }
-
-  function buildExportHTML(dataObj) {
-    const clone = document.documentElement.cloneNode(true);
-    clone.querySelectorAll("[data-mount]").forEach(el => { el.innerHTML = ""; });
-    const cmsBody = clone.querySelector("#cms-body");
-    if (cmsBody) cmsBody.innerHTML = "";
-    const bodyEl = clone.querySelector("body");
-    if (bodyEl) {
-      bodyEl.style.overflow = "";
-      bodyEl.classList.toggle("hyphens-on", ((dataObj.typography || {}).autoHyphens !== false));
-    }
-    ["#cms-modal", "#auth-modal", "#lightbox", "#pe-modal"].forEach(sel => {
-      const el = clone.querySelector(sel);
-      if (el) el.classList.remove("open");
-    });
-    const floatBtn = clone.querySelector("#float-top-btn");
-    if (floatBtn) floatBtn.classList.remove("visible");
-    const tw = clone.querySelector("#toast-wrap");
-    if (tw) tw.innerHTML = "";
-    clone.style.setProperty("--collapsed-lines", String(Number((dataObj.settings || {}).collapsedLines) || 5));
-    applyTypographyCSS(clone, dataObj, false);
-    syncMetaTags(clone, dataObj, true);
-    const seed = clone.querySelector("#portfolio-seed");
-    if (seed) {
-      seed.textContent = "\n" + JSON.stringify(dataObj, null, 2).replace(/<\/script/gi, "<\\/script") + "\n";
-    }
-    return "<!DOCTYPE html>\n" + clone.outerHTML;
-  }
-
-  function exportStandaloneHTML() {
-    const html = buildExportHTML(siteData);
-    downloadBlob(new Blob([html], { type: "text/html;charset=utf-8" }), "index.html");
-    toast("Exported clean index.html", "ok");
-  }
-
-  function uint8ToBase64(bytes) {
-    let bin = "";
-    const chunk = 0x8000;
-    for (let i = 0; i < bytes.length; i += chunk) {
-      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
-    }
-    return btoa(bin);
-  }
-
-  async function ghPutFile(cfg, filePath, base64Content, message, log) {
-    const api = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${filePath}`;
-    const headers = { Authorization: `Bearer ${cfg.token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" };
-    let sha;
-    const getRes = await fetch(`${api}?ref=${encodeURIComponent(cfg.branch)}`, { headers });
-    if (getRes.ok) sha = (await getRes.json()).sha;
-    log(`Uploading ${filePath}...`);
-    const putRes = await fetch(api, {
-      method: "PUT",
-      headers,
-      body: JSON.stringify({ message, content: base64Content, branch: cfg.branch, ...(sha ? { sha } : {}) })
-    });
-    if (!putRes.ok) throw new Error(`GitHub rejected ${filePath} (HTTP ${putRes.status})`);
-  }
-
-  async function publishToGitHub() {
-    const cfg = saveGhCfg();
-    const logEl = document.getElementById("gh-log");
-    logEl.style.display = "block";
-    logEl.textContent = "";
-    const log = msg => { logEl.textContent += msg + "\n"; logEl.scrollTop = logEl.scrollHeight; };
-
-    if (!cfg.owner || !cfg.repo || !cfg.token) { log("Error: Fill Username, Repository Name, and Token."); return; }
-    try {
-      const exportData = JSON.parse(JSON.stringify(siteData));
-      for (const role of exportData.roles) {
-        for (const m of (role.media || [])) {
-          if (m.src && m.src.startsWith("idb://")) {
-            const blob = await idbGet(m.src.slice(6));
-            if (blob) {
-              const fname = slugFileName(m.filename || m.caption, "mp4");
-              const relPath = `media/${fname}`;
-              const buf = new Uint8Array(await blob.arrayBuffer());
-              await ghPutFile(cfg, relPath, uint8ToBase64(buf), `Upload video ${fname}`, log);
-              m.src = relPath; m.filename = fname;
-            }
-          }
-        }
-      }
-      if (exportData.settings && exportData.settings.cvUrl && exportData.settings.cvUrl.startsWith("idb://")) {
-        const cvBlob = await idbGet(exportData.settings.cvUrl.slice(6));
-        if (cvBlob) {
-          const fname = slugFileName(exportData.settings.cvFilename || "Wai-Phyo-Aung-CV.pdf", "pdf");
-          const relPath = `media/${fname}`;
-          const buf = new Uint8Array(await cvBlob.arrayBuffer());
-          await ghPutFile(cfg, relPath, uint8ToBase64(buf), `Upload CV ${fname}`, log);
-          exportData.settings.cvUrl = relPath;
-          exportData.settings.cvFilename = fname;
-        }
-      }
-      const html = buildExportHTML(exportData);
-      const htmlBytes = new TextEncoder().encode(html);
-      await ghPutFile(cfg, cfg.path, uint8ToBase64(htmlBytes), "Update portfolio via built-in CMS", log);
-      siteData = exportData;
-      saveDraft(false);
-      log("Published cleanly! GitHub Pages refreshes within ~1–2 minutes.");
-      toast("Published to GitHub Pages", "ok");
-    } catch (err) {
-      log("Error: " + err.message);
-      toast("Publish failed — see log", "err");
-    }
-  }
-
-  /* ---------------- WIRE GLOBAL EVENTS ---------------- */
-  document.querySelectorAll("[data-page]").forEach(a => {
-    a.addEventListener("click", e => { e.preventDefault(); showPage(a.dataset.page); });
-  });
-
-  document.getElementById("admin-trigger-btn").onclick = openAdminEntry;
+  document.querySelectorAll("[data-page]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); showPage(a.dataset.page); }));
   document.getElementById("float-top-btn").onclick = scrollTopSmooth;
-  window.addEventListener("scroll", () => {
-    document.getElementById("float-top-btn").classList.toggle("visible", window.scrollY > 360);
-  }, { passive: true });
-
-  document.getElementById("auth-close").onclick = () => document.getElementById("auth-modal").classList.remove("open");
-  document.getElementById("cms-close-btn").onclick = closeCMS;
-  document.getElementById("cms-preview-btn").onclick = closeCMS;
-  document.getElementById("cms-save-btn").onclick = () => saveDraft(true);
-  document.getElementById("cms-export-btn").onclick = exportStandaloneHTML;
-  document.querySelectorAll(".cms-tab").forEach(b => b.onclick = () => switchCMSTab(b.dataset.cms));
-
-  // Lightbox controls
+  window.addEventListener("scroll", () => { document.getElementById("float-top-btn").classList.toggle("visible", window.scrollY > 360); }, { passive: true });
   document.getElementById("lb-close").onclick = closeLightbox;
   document.getElementById("lb-prev").onclick = () => stepLightbox(-1);
   document.getElementById("lb-next").onclick = () => stepLightbox(1);
@@ -5609,86 +2751,13 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
   document.getElementById("lb-zoom-out").onclick = () => { lbZoom = Math.max(1, +(lbZoom - 0.35).toFixed(2)); applyLbZoom(); };
   document.getElementById("lb-zoom-reset").onclick = () => { lbZoom = 1; applyLbZoom(); };
   document.getElementById("lightbox").addEventListener("click", e => { if (e.target.id === "lightbox") closeLightbox(); });
-
   document.addEventListener("keydown", e => {
-    if (e.key === "Escape") {
-      if (document.getElementById("pe-modal").classList.contains("open")) { closePE(); return; }
-      if (document.getElementById("lightbox").classList.contains("open")) closeLightbox();
-      else if (document.getElementById("auth-modal").classList.contains("open")) document.getElementById("auth-modal").classList.remove("open");
-    } else if (document.getElementById("lightbox").classList.contains("open")) {
-      if (e.key === "ArrowLeft") stepLightbox(-1);
-      else if (e.key === "ArrowRight") stepLightbox(1);
-    }
+    if (!document.getElementById("lightbox").classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    else if (e.key === "ArrowLeft") stepLightbox(-1);
+    else if (e.key === "ArrowRight") stepLightbox(1);
   });
-
-  // Photo Editor Controls
-  document.getElementById("pe-close").onclick = closePE;
-  document.getElementById("pe-cancel").onclick = closePE;
-  document.getElementById("pe-reset").onclick = () => { resetPEState(); drawPE(); };
-  document.getElementById("pe-download").onclick = () => {
-    const dataUrl = getPEOutputDataUrl();
-    if (!dataUrl) return;
-    const a = document.createElement("a");
-    a.href = dataUrl; a.download = "edited-photo.jpg"; a.click();
-  };
-  document.getElementById("pe-apply").onclick = () => {
-    const dataUrl = getPEOutputDataUrl();
-    if (dataUrl && peCallback) peCallback(dataUrl);
-    closePE();
-  };
-  document.getElementById("pe-zoom").oninput = e => { peState.zoom = parseFloat(e.target.value); document.getElementById("pe-zoom-val").textContent = peState.zoom.toFixed(1) + "x"; drawPE(); };
-  document.getElementById("pe-bri").oninput = e => { peState.bri = Number(e.target.value); document.getElementById("pe-bri-val").textContent = peState.bri + "%"; drawPE(); };
-  document.getElementById("pe-con").oninput = e => { peState.con = Number(e.target.value); document.getElementById("pe-con-val").textContent = peState.con + "%"; drawPE(); };
-  document.getElementById("pe-sat").oninput = e => { peState.sat = Number(e.target.value); document.getElementById("pe-sat-val").textContent = peState.sat + "%"; drawPE(); };
-  document.getElementById("pe-quality").onchange = updatePESizeEstimate;
-  document.getElementById("pe-rot-l").onclick = () => { peState.rot = (peState.rot - 90) % 360; drawPE(); };
-  document.getElementById("pe-rot-r").onclick = () => { peState.rot = (peState.rot + 90) % 360; drawPE(); };
-  document.getElementById("pe-flip-h").onclick = () => { peState.flipH = !peState.flipH; drawPE(); };
-  document.getElementById("pe-flip-v").onclick = () => { peState.flipV = !peState.flipV; drawPE(); };
-  document.querySelectorAll("#pe-ratios .pe-chip").forEach(btn => {
-    btn.onclick = () => {
-      document.querySelectorAll("#pe-ratios .pe-chip").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      peState.ratio = btn.dataset.ratio;
-      peState.panX = 0; peState.panY = 0;
-      drawPE();
-    };
-  });
-  document.querySelectorAll("#pe-presets .pe-chip").forEach(btn => {
-    btn.onclick = () => {
-      document.querySelectorAll("#pe-presets .pe-chip").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      const p = btn.dataset.preset;
-      if (p === "original") { peState.bri = 100; peState.con = 100; peState.sat = 100; }
-      else if (p === "auto") { peState.bri = 106; peState.con = 112; peState.sat = 110; }
-      else if (p === "doc") { peState.bri = 112; peState.con = 128; peState.sat = 75; }
-      else if (p === "bw") { peState.bri = 105; peState.con = 118; peState.sat = 0; }
-      document.getElementById("pe-bri").value = String(peState.bri); document.getElementById("pe-bri-val").textContent = peState.bri + "%";
-      document.getElementById("pe-con").value = String(peState.con); document.getElementById("pe-con-val").textContent = peState.con + "%";
-      document.getElementById("pe-sat").value = String(peState.sat); document.getElementById("pe-sat-val").textContent = peState.sat + "%";
-      drawPE();
-    };
-  });
-  const peCanvas = document.getElementById("pe-canvas");
-  peCanvas.addEventListener("pointerdown", e => {
-    peDragging = true;
-    peDragStart = { x: e.clientX, y: e.clientY, px: peState.panX, py: peState.panY };
-    peCanvas.setPointerCapture(e.pointerId);
-  });
-  peCanvas.addEventListener("pointermove", e => {
-    if (!peDragging) return;
-    peState.panX = peDragStart.px + (e.clientX - peDragStart.x);
-    peState.panY = peDragStart.py + (e.clientY - peDragStart.y);
-    drawPE();
-  });
-  peCanvas.addEventListener("pointerup", () => { peDragging = false; });
-  peCanvas.addEventListener("pointercancel", () => { peDragging = false; });
-
-  window.addEventListener("hashchange", () => {
-    const h = location.hash.slice(1) || "home";
-    if (h === "admin") openAdminEntry();
-    else showPage(h);
-  });
+  window.addEventListener("hashchange", () => showPage(location.hash.slice(1) || "home"));
   window.addEventListener("resize", () => {
     if (document.getElementById("experience").classList.contains("active")) {
       renderExperience();
@@ -5696,15 +2765,8 @@ ul.ta-center,ul.ta-right{list-style-position:inside;padding-left:0!important}
     }
   });
 
-  // Boot
   renderAll();
-  const initHash = location.hash.slice(1) || "home";
-  if (initHash === "admin") {
-    showPage("home");
-    openAdminEntry();
-  } else {
-    showPage(initHash);
-  }
+  showPage(location.hash.slice(1) || "home");
 })();
 </script>
 
